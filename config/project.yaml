@@ -56,3 +56,17 @@ learning:
   max_variables_changed_per_day: 2
   wins_to_become_rule: 3
   wild_card_per_week: 1
+
+accounts:
+  youtube: { windsor_account: "185903", channel: "CreaVisions", channel_id: UCydMWFj5ToZBBCJZTAbUHBw }
+  instagram: { windsor_account: "17841452812302513", username: creav1sions }
+
+hosting:                        # Windsor uploads only from a public URL
+  repo: creavisions/assets      # public repo
+  path: video-agents/           # file name: day-NN-<slug>.mp4
+  url_template: "https://raw.githubusercontent.com/creavisions/assets/main/video-agents/{file}"
+
+youtube_upload:
+  category_id: "27"             # Education
+  made_for_kids: false
+  title_suffix: " #shorts"

@@ -19,7 +19,7 @@ If today has no final instruction (no reply from the owner), keep the last appro
 4. **Narrate** with ElevenLabs using the channel voice in `config/project.yaml`. One take only: check remaining characters first, and if fewer than 2 videos' worth remain beyond today, say so in the log so the Editor-in-chief can warn the owner.
 5. **Build the video** with `scripts/build_video.sh`: 1080×1920, captions burned in, patent number on screen, music bed under the voice.
 6. **Check it**: watch stills at 0 s, 2 s, the midpoint and the end. Confirm captions sit in the safe zone, audio levels, length 35–50 s.
-7. **Post** at 16:00 via Windsor.ai to YouTube Shorts and Instagram Reels: title (under 60 characters), caption, 3–5 hashtags, AI label if realistic synthetic media is used, and the line "Voice: ElevenLabs (elevenlabs.io)" in the description (required on the free plan).
+7. **Host** the final MP4 in the public repo given by `hosting` in `config/project.yaml` (commit and push), then **post** at 16:00 via Windsor.ai using that public URL: YouTube `upload_video`, Instagram `create_video_post` with `is_ai_generated` where it applies to YouTube Shorts and Instagram Reels: title (under 60 characters), caption, 3–5 hashtags, AI label if realistic synthetic media is used, and the line "Voice: ElevenLabs (elevenlabs.io)" in the description (required on the free plan).
 8. **Log it**: append a row to `log/studio-log.csv` with the video's variables (hook style, pillar, length, voice pace, music, visual treatment) and post URLs.
 
 ## Never
