@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.mp3
+*.wav
+renders/
+work/
+.env
+*.key
+__pycache__/

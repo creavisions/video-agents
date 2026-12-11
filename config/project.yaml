@@ -1,0 +1,44 @@
+project: video-agents
+organization: creavisions
+niche: forgotten-patents
+timezone: Europe/Amsterdam
+duration_days: 30
+
+email:
+  sender: kraetos.creavisions@gmail.com
+  report_to: sinhabhinv@gmail.com
+  subject_prefix: "[Forgotten Patents]"
+
+schedule:
+  producer_start: "09:00"
+  post_time: "16:00"
+  analyst_start: "18:00"
+  report_send: "19:00"
+  approval_deadline: "08:30"
+  final_instruction: "08:45"
+
+platforms:
+  - youtube_shorts
+  - instagram_reels
+posting_via: windsor_ai_social
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  min_seconds: 35
+  max_seconds: 50
+  narration_wpm: [150, 170]
+
+content_pillars:
+  - absurd-inventions
+  - ahead-of-their-time
+  - famous-inventors-failures
+  - everyday-objects-first-patents
+  - patent-battles
+
+learning:
+  min_views_for_signal: 500
+  max_variables_changed_per_day: 2
+  wins_to_become_rule: 3
+  wild_card_per_week: 1
