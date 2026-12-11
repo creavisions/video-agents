@@ -2,16 +2,18 @@
 # Build a 1080x1920 short from patent drawing images, narration, captions and optional music.
 #
 # Usage:
-#   scripts/build_video.sh -n narration.mp3 -s captions.srt -p "US 556,248" -o out.mp4 [-m music.mp3] img1.png img2.png ...
+#   scripts/build_video.sh -n narration.mp3 -s captions.srt -p "US 556,248" -o out.mp4 [-m music.mp3] [-d "5.3,2.6,..."] img1.png img2.png ...
 #
-# Each image gets an equal share of the narration length with a slow push-in (Ken Burns).
+# Each image gets a slow push-in (Ken Burns). With -d, image i is shown for the i-th
+# duration (seconds; the last image runs to the end); without it, images share the length equally.
+# Use the phrase starts from scripts/align_captions.py to cut on the narration.
 # Captions are burned in inside the safe zone; the patent number stays on screen.
 set -euo pipefail
 
-MUSIC="" ; NARR="" ; SRT="" ; PATENT="" ; OUT="out.mp4"
-while getopts "n:s:p:o:m:" opt; do
+MUSIC="" ; NARR="" ; SRT="" ; PATENT="" ; OUT="out.mp4" ; DURS=""
+while getopts "n:s:p:o:m:d:" opt; do
   case $opt in
-    n) NARR=$OPTARG ;; s) SRT=$OPTARG ;; p) PATENT=$OPTARG ;; o) OUT=$OPTARG ;; m) MUSIC=$OPTARG ;;
+    n) NARR=$OPTARG ;; s) SRT=$OPTARG ;; p) PATENT=$OPTARG ;; o) OUT=$OPTARG ;; m) MUSIC=$OPTARG ;; d) DURS=$OPTARG ;;
     *) echo "bad option" >&2; exit 1 ;;
   esac
 done
@@ -23,12 +25,17 @@ TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NARR")
 DUR=$(python3 -c "print(round($DUR + 0.6, 2))")              # small tail after the last word
-PER=$(python3 -c "print(round($DUR / $#, 3))")
-FRAMES=$(python3 -c "import math; print(math.ceil($PER * $FPS))")
+N=$#
+# Per-image durations: from -d, else equal shares; the last image absorbs the remainder.
+read -r -a PERS <<< "$(python3 -c "
+d=[float(x) for x in '$DURS'.split(',') if x.strip()][:$N-1] if '$DURS' else []
+d=d+[$DUR/$N]*($N-1-len(d)); d.append(max($DUR-sum(d),0.5)); print(' '.join(f'{x:.3f}' for x in d))")"
 
 # 1. One clip per image: fit on a paper-white canvas, then slow zoom toward the centre.
 i=0
 for img in "$@"; do
+  PER=${PERS[$i]}
+  FRAMES=$(python3 -c "import math; print(math.ceil($PER * $FPS))")
   i=$((i + 1))
   ffmpeg -y -v error -loop 1 -i "$img" -t "$PER" -filter_complex "
     color=c=0xF4F1EA:s=${W}x${H}:r=$FPS[bg];

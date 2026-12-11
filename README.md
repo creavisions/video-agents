@@ -40,3 +40,13 @@ templates/   Report email and script templates
 - Network access to `patents.google.com` and `patentimages.storage.googleapis.com`
 
 Live plan doc: https://claude.ai/artifact/Xsr2VDD8jjpDmUhpNA3rPb
+
+## Build a video (example: the pilot)
+
+```
+scripts/align_captions.py narration.wav phrases.txt captions.srt phrases.json "556,248=five hundred fifty six thousand two hundred forty eight"
+scripts/build_video.sh -n narration.wav -s captions.srt -p "US Patent 556,248 · 1896" -d "5.30,2.64,..." -o out.mp4 shot1.png shot2.png ...
+```
+
+`phrases.txt` holds one line per shot; the shot durations come from the phrase starts in `phrases.json`.
+Allowed domains also needed: `elevenlabsusercontent.com` (to download narration).
