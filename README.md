@@ -1,6 +1,6 @@
 # video-agents
 
-A creavisions subproject: three AI agents that run a faceless short-video channel, posting one video a day to YouTube Shorts and Instagram Reels for a 30-day experiment, learning from feedback and from daily human approval.
+A creavisions subproject: three AI agents that run a faceless short-video channel, posting 14 videos (one every other day) to YouTube Shorts and Instagram Reels over a 30-day experiment, learning from feedback and from daily human approval.
 
 **Niche (v1):** Forgotten Patents — one real, strange invention per day, told in 35–50 seconds around its original patent drawing.
 
@@ -12,7 +12,13 @@ A creavisions subproject: three AI agents that run a faceless short-video channe
 | Analyst | Pulls stats, reads comments, writes the learning plan | [agents/analyst.md](agents/analyst.md) |
 | Editor-in-chief | Challenges the plan, emails the 19:00 report, turns your reply into the final instruction | [agents/editor-in-chief.md](agents/editor-in-chief.md) |
 
-Daily loop (Europe/Amsterdam): Producer 09:00 → post 16:00 → Analyst 18:00 → report email 19:00 → your APPROVE / REJECT reply by 08:30 → final instruction 08:45 → next video.
+Two-day cycle (Europe/Amsterdam), repeated 14 times:
+
+- **Video day** (1, 3 … 27): final instruction 08:45 → Producer 09:00 → post 16:00
+- **Report day** (2, 4 … 28): Analyst 18:00 → report email 19:00 → your APPROVE / REJECT reply by 08:30 next morning
+- **Day 30**: review
+
+Narration runs on the ElevenLabs free plan (10,000 characters a month), so scripts are capped at 100 words and every description credits ElevenLabs. Upgrade before monetizing.
 
 All agents follow the ten principles in [docs/playbook.md](docs/playbook.md).
 

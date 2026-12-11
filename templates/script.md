@@ -1,4 +1,4 @@
-# Script template (90–130 words, 35–50 s)
+# Script template (85–100 words, 35–45 s, hard cap 100 words)
 
 | Beat | Time | Purpose | Visual |
 | --- | --- | --- | --- |

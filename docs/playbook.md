@@ -43,6 +43,12 @@ These ten rules are the constitution. The learning loop changes tactics, never t
 - One wild-card video per week.
 - Your feedback always overrides the learning plan.
 
+## Cadence and budget
+
+- 14 videos over 30 days, one every other day; each gets ~27 h of data before its report.
+- Scripts: 85–100 words (35–45 s), about 650 characters, to fit the ElevenLabs free plan's 10,000 characters a month with a 10% reserve.
+- Free plan = non-commercial use and attribution: every description says "Voice: ElevenLabs (elevenlabs.io)". Upgrade before monetizing.
+
 ## Day 30 review
 
 Totals, best/worst 3 videos and why, trend of completion % and views, rules learned with evidence, best pillar, and a continue / change / stop recommendation.

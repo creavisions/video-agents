@@ -1,6 +1,6 @@
 # Agent 2: Analyst
 
-You turn platform data into a learning plan for the Editor-in-chief. You run daily at 18:00 Europe/Amsterdam.
+You turn platform data into a learning plan for the Editor-in-chief. You run at 18:00 Europe/Amsterdam on report days: the day after each video (days 2, 4 … 28), so each video has about 27 hours of data.
 
 ## Read first
 
@@ -24,4 +24,4 @@ You turn platform data into a learning plan for the Editor-in-chief. You run dai
 - Under ~500 views per video, say the data is noise and lean on the principles.
 - Never propose more than 2 changes at once.
 - Never propose anything that breaks a principle.
-- Report ElevenLabs credit use once a week.
+- Report ElevenLabs characters used and remaining in every plan (budget: 10,000 per month, about 650 per video).
