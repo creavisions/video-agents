@@ -1,52 +1,57 @@
-# video-agents
+# video-agents · CreaVisions
 
-A creavisions subproject: three AI agents that run a faceless short-video channel, posting 14 videos (one every other day) to YouTube Shorts and Instagram Reels over a 30-day experiment, learning from feedback and from daily human approval.
+A creavisions subproject: a small team of AI agents runs the **CreaVisions** short-video channel on YouTube (CreaVisions) and Instagram (@creav1sions). Videos are educational, funny and sometimes inspiring: true stories from the archive of human ingenuity, starting with forgotten patents. Run: 14 videos over 30 days (12 Dec 2026 – 10 Jan 2027).
 
-**Niche (v1):** Forgotten Patents — one real, strange invention per day, told in 35–50 seconds around its original patent drawing.
+## Team
 
-## How it works
-
-| Agent | Job | Prompt |
+| Name | Role | Prompt |
 | --- | --- | --- |
-| Producer | Picks the patent, writes the script, builds the video, posts it | [agents/producer.md](agents/producer.md) |
-| Analyst | Pulls stats, reads comments, writes the learning plan | [agents/analyst.md](agents/analyst.md) |
-| Editor-in-chief | Challenges the plan, emails the 19:00 report, turns your reply into the final instruction | [agents/editor-in-chief.md](agents/editor-in-chief.md) |
+| **Abhinav** | Project manager (human). Approves every video by email | – |
+| **Kraetos** | Producer: makes and posts the video after approval | [agents/producer.md](agents/producer.md) |
+| **Eve** | Analyst: stats + best-practice research, one report with recommendations | [agents/analyst.md](agents/analyst.md) |
+| **Solaris** | Editor-in-chief: reviews Eve's report, adds editorial and styling advice, emails the proposal | [agents/editor-in-chief.md](agents/editor-in-chief.md) |
 
-Two-day cycle (Europe/Amsterdam), repeated 14 times:
+More in [team/team.md](team/team.md).
 
-- **Video day** (1, 3 … 27): final instruction 08:45 → Producer 09:00 → post 16:00
-- **Report day** (2, 4 … 28): Analyst 18:00 → report email 19:00 → your APPROVE / REJECT reply by 08:30 next morning
-- **Day 30**: review
+## Rhythm (Europe/Amsterdam)
 
-Narration runs on the ElevenLabs free plan (10,000 characters a month), so scripts are capped at 100 words and every description credits ElevenLabs. Upgrade before monetizing.
+- **Post day** (planned odd days): Kraetos checks for Abhinav's APPROVE at 09:11, 13:19 and 20:16, then produces, posts and emails the live links.
+- **Report day** (the day after a post): Eve researches at 10:14 and 17:13 and writes one report with stats and recommendations; Solaris reviews it at 19:07 and emails the proposal.
+- **Day 29:** Eve's 30-day stats. **Day 30:** Solaris' final review.
 
-All agents follow the ten principles in [docs/playbook.md](docs/playbook.md).
+Every run follows [docs/run-protocol.md](docs/run-protocol.md), which decides from the files in `reports/` what is due, so a late approval shifts the plan instead of breaking it.
 
 ## Layout
 
 ```
-agents/      Agent system prompts
-config/      Project settings (emails, times, platforms)
-docs/        Playbook and principles
-log/         Studio Log: one row per video, plus approved instructions
-scripts/     Video build pipeline (ffmpeg)
-templates/   Report email and script templates
+agents/      Prompts for Kraetos, Eve and Solaris
+brand/       Brand guide, fonts, channel copy, later recommendations
+config/      Project settings (team, schedule, emails, voice, accounts)
+docs/        Playbook (principles) and run protocol
+log/         Studio Log (one row per video), runs log, video working files
+reports/     Every report, plus index.md as the progress tracker
+scripts/     Video pipeline: captions, build, cover
+team/        Team page and avatars
+templates/   Eve's report, Solaris' email, script template
 ```
 
-## Requirements
-
-- ffmpeg 6+ with libx264, libass
-- ElevenLabs (narration), Windsor.ai for Social Media (posting + stats), Gmail (reports)
-- Network access to `patents.google.com` and `patentimages.storage.googleapis.com`
-
-Live plan doc: https://claude.ai/artifact/Xsr2VDD8jjpDmUhpNA3rPb
-
-## Build a video (example: the pilot)
+## Build a video
 
 ```
 scripts/align_captions.py narration.wav phrases.txt captions.srt phrases.json "556,248=five hundred fifty six thousand two hundred forty eight"
-scripts/build_video.sh -n narration.wav -s captions.srt -p "US Patent 556,248 · 1896" -d "5.30,2.64,..." -o out.mp4 shot1.png shot2.png ...
+scripts/build_video.sh -n narration.wav -s captions.srt -o out.mp4 \
+    -p "US PATENT 556,248 · 1896" -t "A hat that says hello for you" -q "Would you wear one?" \
+    -d "5.30,2.64,..." shot1.png shot2.png ...
+scripts/make_cover.py shot1.png "A hat that says hello" "US PATENT 556,248 · 1896" cover.jpg --highlight HELLO
 ```
 
-`phrases.txt` holds one line per shot; the shot durations come from the phrase starts in `phrases.json`.
-Allowed domains also needed: `elevenlabsusercontent.com` (to download narration).
+`phrases.txt` holds one line per shot; shot durations come from the phrase starts in `phrases.json`.
+
+## Requirements
+
+- ffmpeg 6+ with libx264 and libass; Python 3 with Pillow
+- Connectors: ElevenLabs (narration), Windsor.ai for Social Media (posting and stats), Gmail (reports)
+- Allowed domains: `patents.google.com`, `patentimages.storage.googleapis.com`, `elevenlabsusercontent.com`
+- Push access to `creavisions/video-agents` and `creavisions/assets` (public video hosting)
+
+Plan doc: https://claude.ai/artifact/Xsr2VDD8jjpDmUhpNA3rPb

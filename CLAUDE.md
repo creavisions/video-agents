@@ -1,9 +1,13 @@
-# video-agents (creavisions)
+# video-agents (CreaVisions)
 
-Agent-run daily short-video channel. Read `README.md`, then the agent prompt for your role in `agents/`.
+Agent-run short-video channel. Team: Kraetos (Producer), Eve (Analyst), Solaris (Editor-in-chief), Abhinav (project manager, human).
 
-- Principles in `docs/playbook.md` are fixed; only the owner changes them.
-- Settings live in `config/project.yaml`; never hard-code emails or times elsewhere.
-- `log/` is the shared memory between runs: append, never rewrite history.
-- Commit after each run with a message like `day 07: producer posted US 556,248`.
-- Never commit secrets, API keys or rendered video files (see `.gitignore`).
+Start every run with `docs/run-protocol.md`, then the prompt for your role in `agents/`.
+
+- Principles in `docs/playbook.md` and the look in `brand/brand-guide.md` are fixed; only Abhinav changes them.
+- Settings live in `config/project.yaml`; never hard-code emails, ids or times elsewhere.
+- Every report is a file in `reports/` plus a row in `reports/index.md`. `log/` and `reports/` are append-only history.
+- Kraetos never produces or posts without Abhinav's APPROVE.
+- No AI labels and no voice credits on posts.
+- Commit after each run with a message like `day 07: eve report (video #4)`.
+- Never commit secrets or API keys. Rendered videos go to `creavisions/assets`, not this repo.

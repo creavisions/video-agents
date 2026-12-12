@@ -1,30 +1,66 @@
 project: video-agents
 organization: creavisions
-niche: forgotten-patents
+brand: CreaVisions
 timezone: Europe/Amsterdam
-duration_days: 30
-videos_total: 14
-cadence: every_other_day        # videos on days 1,3,5,...,27; report days 2,4,...,28; review day 30
+
+run:
+  day_1: "2026-12-12"           # Day N = date - 2026-12-11
+  last_day: 30                  # 2027-01-10
+  videos_total: 14              # pilot = #1 (day 1)
+  planned_rhythm: "odd days post, even days report"
+  max_posts_per_day: 1
+  last_production_day: 28
+  final_stats_day: 29           # Eve
+  final_review_day: 30          # Solaris
+
+team:
+  project_manager: { name: Abhinav, email: sinhabhinv@gmail.com }
+  producer: { name: Kraetos, prompt: agents/producer.md }
+  analyst: { name: Eve, prompt: agents/analyst.md }
+  editor_in_chief: { name: Solaris, prompt: agents/editor-in-chief.md }
+
+schedule:                       # Europe/Amsterdam; each run checks state first (docs/run-protocol.md)
+  eve_morning: "10:14"
+  eve_evening: "17:13"
+  solaris: "19:07"
+  kraetos: ["09:11", "13:19", "20:16"]
 
 email:
   sender: kraetos.creavisions@gmail.com
   report_to: sinhabhinv@gmail.com
-  subject_prefix: "[Forgotten Patents]"
+  subjects:                     # Abhinav can filter on these in his own inbox
+    proposal: "[CreaVisions] Proposal · Day NN · Video #K: <hook>"
+    live: "[CreaVisions] Live · Video #K: <hook>"
+    alert: "[CreaVisions] Alert · <what failed>"
+    review: "[CreaVisions] Review · Day 30 · 30-day results"
+  labels:                       # in the agents' mailbox
+    proposals: CreaVisions/Proposals
+    live: CreaVisions/Live videos
+    approvals: CreaVisions/Approvals
+    alerts: CreaVisions/Alerts
+    reviews: CreaVisions/Reviews
 
-schedule:                       # a 2-day cycle, repeated 14 times
-  video_day:
-    final_instruction: "08:45"  # from the owner's reply to the last report
-    producer_start: "09:00"
-    post_time: "16:00"
-  report_day:                   # the day after each video, ~27 h of data
-    analyst_start: "18:00"
-    report_send: "19:00"
-  approval_deadline: "08:30"    # next morning (the next video day)
+reports:
+  folder: reports/
+  index: reports/index.md
+  files:
+    eve_morning: reports/day-NN-eve-am.md
+    eve_report: reports/day-NN-eve.md
+    solaris: reports/day-NN-solaris.md
+    solaris_revision: reports/day-NN-solaris-rev.md
+    kraetos: reports/day-NN-kraetos.md
 
-platforms:
-  - youtube_shorts
-  - instagram_reels
-posting_via: windsor_ai_social
+voice:
+  provider: elevenlabs
+  voice_id: cQM5BVS8WaKITkk3oMfP  # Oliver, British male
+  voice_name: Oliver
+  model_id: eleven_multilingual_v2
+  generations_count: 1
+  plan: free
+  monthly_character_budget: 10000
+  characters_per_video_target: 650
+  reserve_pct: 10
+  max_atempo: 1.15
 
 video:
   width: 1080
@@ -32,30 +68,12 @@ video:
   fps: 30
   min_seconds: 35
   max_seconds: 45
-  narration_wpm: [150, 170]
   script_max_words: 100
+  brand_guide: brand/brand-guide.md
 
-voice:
-  provider: elevenlabs
-  plan: free                    # 10,000 characters/month, non-commercial, attribution required
-  monthly_character_budget: 10000
-  characters_per_video_target: 650
-  reserve_pct: 10
-  description_credit: "Voice: ElevenLabs (elevenlabs.io)"
-  upgrade_before_monetizing: true
-
-content_pillars:
-  - absurd-inventions
-  - ahead-of-their-time
-  - famous-inventors-failures
-  - everyday-objects-first-patents
-  - patent-battles
-
-learning:
-  min_views_for_signal: 500
-  max_variables_changed_per_day: 2
-  wins_to_become_rule: 3
-  wild_card_per_week: 1
+disclosure:
+  instagram_ai_label: false     # owner's decision
+  voice_credit: false           # owner's decision
 
 accounts:
   youtube: { windsor_account: "185903", channel: "CreaVisions", channel_id: UCydMWFj5ToZBBCJZTAbUHBw }
@@ -63,10 +81,21 @@ accounts:
 
 hosting:                        # Windsor uploads only from a public URL
   repo: creavisions/assets      # public repo
-  path: video-agents/           # file name: day-NN-<slug>.mp4
+  path: video-agents/           # file names: vNN-<slug>.mp4 / .jpg
   url_template: "https://raw.githubusercontent.com/creavisions/assets/main/video-agents/{file}"
 
 youtube_upload:
   category_id: "27"             # Education
   made_for_kids: false
   title_suffix: " #shorts"
+
+content_scope:
+  launch_format: forgotten patents
+  allowed: [forgotten patents, forgotten inventors, odd experiments, origins of everyday objects, failed products, historical life hacks, ideas ahead of their time]
+  must_be: [true and checkable, surprising in 2 seconds, funny, a real takeaway]
+
+learning:
+  min_views_for_signal: 500
+  max_tests_per_video: 2
+  wins_to_become_rule: 3
+  wild_card_every_n_videos: 4

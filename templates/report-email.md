@@ -1,29 +1,43 @@
-Subject: [Forgotten Patents] Video {{video_n}}/14 report: {{one_line_verdict}}
+Subject: [CreaVisions] Proposal · Day {{NN}} · Video #{{K}}: {{hook}}
 
-{{failures_if_any}}
+Hi Abhinav,
 
-YESTERDAY: {{patent_title}} ({{patent_number}})
-- Views: YT {{yt_views}} / IG {{ig_views}}
-- Avg watch time: {{avg_watch_s}} s of {{length_s}} s ({{completion_pct}}% completion)
-- Comments: {{comments}} | Shares: {{shares}} | New followers: {{followers}}
+{{one-line verdict, e.g. "Video #3 held attention better; I propose a sharper hook next."}}
+{{failures or delays, if any}}
 
-TREND (days 1-{{day}}): {{trend_line}}
+LIVE VIDEOS
+#1 {{title}} · YouTube {{yt_link}} · Instagram {{ig_link}}
+…
 
-WHAT WE LEARNED
-- {{learning_1}}
-- {{learning_2}}
+STATS (Eve, as of {{time}})
+#{{k}} YouTube: {{views}} views, {{avg_watch}} s avg ({{pct}}%), {{likes}} likes, {{comments}} comments
+#{{k}} Instagram: {{views}} views, {{likes}} likes, {{comments}} comments, {{shares}} shares, {{saves}} saves
+Totals: {{yt_subs}} YT subscribers · {{ig_followers}} IG followers
+Trend: {{one line}}
 
-PROPOSAL FOR TOMORROW
-- Change: {{change}} (because {{reason}})
-- Patent: {{next_patent}} | Pillar: {{next_pillar}}
-- Hook: "{{next_hook}}"
+EVE RECOMMENDS
+- {{rec 1}}
+- {{rec 2}}
 
-VOICE BUDGET: {{chars_used}} / 10,000 characters used this month ({{videos_left}} videos left)
+SOLARIS ADDS (editing, styling, brand)
+- {{agree / challenge Eve, with reason}}
+- {{editing or styling note}}
+- {{brand or channel note, from day 5}}
+
+PROPOSAL FOR VIDEO #{{K}}
+Topic: {{topic}} ({{source link}})
+Hook: "{{hook line}}"
+Angle and joke: {{angle}}
+Tests: {{test 1}}; {{test 2}}
+Style notes for Kraetos: {{notes}}
+
+Voice budget: {{used}} / 10,000 characters used ({{videos_left}} videos left)
 
 REPLY WITH ONE OF
 APPROVE
-APPROVE, but ...
-REJECT, because ...
-(No reply by 08:30 = keep current settings.)
+APPROVE, but …
+REJECT, because …
+Kraetos produces and posts only after your APPROVE.
 
-- Editor-in-chief
+Solaris
+Editor-in-chief, CreaVisions
