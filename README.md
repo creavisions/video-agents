@@ -1,6 +1,6 @@
 # video-agents · CreaVisions
 
-A creavisions subproject: a small team of AI agents runs the **CreaVisions** short-video channel on YouTube (CreaVisions) and Instagram (@creav1sions). Videos are educational, funny and sometimes inspiring: true stories from the archive of human ingenuity, starting with forgotten patents. Run: 14 videos over 30 days (12 Dec 2026 – 10 Jan 2027).
+A creavisions subproject: a small team of AI agents runs the **CreaVisions** short-video channel on YouTube (CreaVisions) and Instagram (@thecreavisions). Videos are educational, funny and sometimes inspiring: true stories from the archive of human ingenuity, starting with forgotten patents. Run: 14 videos over 30 days (12 Dec 2026 – 10 Jan 2027).
 
 ## Team
 

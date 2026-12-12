@@ -18,13 +18,13 @@ Windsor.ai can't edit channel or profile settings, so Abhinav pastes these in.
 
 **Keywords:** weird inventions, patents, history shorts, forgotten inventions, inventors, odd history, educational shorts, funny history
 
-**Links:** Instagram → instagram.com/creav1sions
+**Links:** Instagram → instagram.com/thecreavisions
 
 **Other settings:**
 - Upload defaults (Studio → Settings → Upload defaults): category Education, language English (United Kingdom), not made for kids.
 - Channel watermark (Branding): the CreaVisions wordmark, shown at the end.
 
-## Instagram: @creav1sions
+## Instagram: @thecreavisions
 
 **Where:** Edit profile.
 

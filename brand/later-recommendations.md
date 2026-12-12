@@ -4,7 +4,7 @@ No rush: let the first few videos give us data first. Solaris raises these one a
 
 | # | Item | Recommendation | Why | When |
 | --- | --- | --- | --- | --- |
-| 1 | Instagram handle | Move from `@creav1sions` to a cleaner handle such as `@creavisions.tv` or `@creavisions.archive`, if one is free | "1" for "i" is hard to say, type and search | Day 5–7, before followers grow |
+| 1 | Handles | **Done 12 Dec:** both platforms renamed to `@thecreavisions` | Easy to say, type and search | Done |
 | 2 | Channel name | Keep **CreaVisions** as the business name; consider a descriptive suffix on YouTube, e.g. "CreaVisions · Weird Inventions" | Tells new viewers what they get | After 4–5 videos, if the niche holds |
 | 3 | Profile icon | A red stamp roundel with "CV" in Anton on archive paper, same on both platforms | Recognisable at 40 px; matches the video stamp | Day 5–7 |
 | 4 | YouTube banner | Paper background, three patent drawings, tagline "Weird inventions. True stories. 45 seconds." | Consistent with the videos | With the icon |

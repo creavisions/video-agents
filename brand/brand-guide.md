@@ -1,6 +1,6 @@
 # CreaVisions brand guide (video-agents)
 
-**Channel:** CreaVisions (YouTube) · @creav1sions (Instagram)
+**Channel:** CreaVisions (YouTube) · @thecreavisions (Instagram)
 **Promise:** Short, funny, true stories from the archive of human ingenuity. Learn something real in 45 seconds, smile while you do.
 **Tone:** Educational first, with dry British wit. Curious, warm, a little cheeky, never mean. Inspiring where the story earns it.
 

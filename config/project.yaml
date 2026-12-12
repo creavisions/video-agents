@@ -79,8 +79,8 @@ disclosure:
   voice_credit: false           # owner's decision
 
 accounts:
-  youtube: { windsor_account: "185903", channel: "CreaVisions", channel_id: UCydMWFj5ToZBBCJZTAbUHBw }
-  instagram: { windsor_account: "17841452812302513", username: creav1sions }
+  youtube: { windsor_account: "185903", channel: "CreaVisions", handle: "@thecreavisions", channel_id: UCydMWFj5ToZBBCJZTAbUHBw }
+  instagram: { windsor_account: "17841452812302513", username: thecreavisions }
 
 hosting:                        # Windsor uploads only from a public URL
   repo: creavisions/assets      # public repo
