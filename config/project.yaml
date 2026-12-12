@@ -23,6 +23,7 @@ schedule:                       # Europe/Amsterdam; each run checks state first 
   eve_morning: "10:14"
   eve_evening: "17:13"
   solaris: "19:07"
+  standup: "08:36"              # daily standup email, docs/standup.md
   kraetos: ["09:11", "13:11", "20:11"]
 
 email:
@@ -33,12 +34,14 @@ email:
     live: "[CreaVisions] Live · Video #K: <hook>"
     alert: "[CreaVisions] Alert · <what failed>"
     review: "[CreaVisions] Review · Day 30 · 30-day results"
+    standup: "[CreaVisions] Standup · Day NN · <date>"
   labels:                       # in the agents' mailbox
     proposals: CreaVisions/Proposals
     live: CreaVisions/Live videos
     approvals: CreaVisions/Approvals
     alerts: CreaVisions/Alerts
     reviews: CreaVisions/Reviews
+    standups: CreaVisions/Standups
 
 reports:
   folder: reports/
@@ -105,4 +108,5 @@ scheduled_tasks:                # claude.ai scheduled tasks (cloud), created 202
   eve_evening: trig_012iuZ7kunaZdfDUdmH9jmcj     # daily 17:13
   solaris: trig_014SmMraCWcXagXN2SQ8hERo         # daily 19:07
   kraetos: trig_01NrN6cG3uz2nKW4ypdAutuJ         # daily 09:11, 13:11, 20:11
+  standup: trig_013aAcryrSyyjhdGBoFWaCN8         # daily 08:36
   note: "each run checks state and exits if nothing is due; delete these after 2027-01-10"

@@ -17,6 +17,7 @@ More in [team/team.md](team/team.md).
 
 - **Post day** (planned odd days): Kraetos checks for Abhinav's APPROVE at 09:11, 13:11 and 20:11, then produces, posts and emails the live links.
 - **Report day** (the day after a post): Eve researches at 10:14 and 17:13 and writes one report with stats and recommendations; Solaris reviews it at 19:07 and emails the proposal.
+- **Every morning, 08:36:** a standup email with each agent's yesterday / today / blockers ([docs/standup.md](docs/standup.md)).
 - **Day 29:** Eve's 30-day stats. **Day 30:** Solaris' final review.
 
 Every run follows [docs/run-protocol.md](docs/run-protocol.md), which decides from the files in `reports/` what is due, so a late approval shifts the plan instead of breaking it.
