@@ -3,7 +3,7 @@
 | | Name | Role | Runs | Writes |
 | --- | --- | --- | --- | --- |
 | ![](avatars/abhinav.png) | **Abhinav** | Project manager (human) | Approves or rejects every proposal by email | Replies to Solaris |
-| ![](avatars/kraetos.png) | **Kraetos** | Producer | Post days, after approval (09:11, 13:19, 20:16) | Video, posts, `reports/day-NN-kraetos.md` |
+| ![](avatars/kraetos.png) | **Kraetos** | Producer | Post days, after approval (09:11, 13:11, 20:11) | Video, posts, `reports/day-NN-kraetos.md` |
 | ![](avatars/eve.png) | **Eve** | Analyst | Report days: research at 10:14 and 17:13 | `reports/day-NN-eve-am.md`, `reports/day-NN-eve.md` |
 | ![](avatars/solaris.png) | **Solaris** | Editor-in-chief | Report days at 19:07 (and on rejection) | `reports/day-NN-solaris.md`, the proposal email |
 

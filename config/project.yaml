@@ -23,7 +23,7 @@ schedule:                       # Europe/Amsterdam; each run checks state first 
   eve_morning: "10:14"
   eve_evening: "17:13"
   solaris: "19:07"
-  kraetos: ["09:11", "13:19", "20:16"]
+  kraetos: ["09:11", "13:11", "20:11"]
 
 email:
   sender: kraetos.creavisions@gmail.com
@@ -99,3 +99,10 @@ learning:
   max_tests_per_video: 2
   wins_to_become_rule: 3
   wild_card_every_n_videos: 4
+
+scheduled_tasks:                # claude.ai scheduled tasks (cloud), created 2026-12-12
+  eve_morning: trig_016mB9nRxKemJDDmnzPbEy3H     # daily 10:14
+  eve_evening: trig_012iuZ7kunaZdfDUdmH9jmcj     # daily 17:13
+  solaris: trig_014SmMraCWcXagXN2SQ8hERo         # daily 19:07
+  kraetos: trig_01NrN6cG3uz2nKW4ypdAutuJ         # daily 09:11, 13:11, 20:11
+  note: "each run checks state and exits if nothing is due; delete these after 2027-01-10"
