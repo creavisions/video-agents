@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 2 | 2026-12-13 | Solaris | #2 | [day-02-solaris.md](day-02-solaris.md) | Proposal emailed: video #2 Lincoln's patent (US 6,469, 1849), hook "One US president holds a patent"; tests: reveal by 8 s, ~35 s; #2 logged as Archive Pop baseline |
 | 2 | 2026-12-13 | Eve | #1 | [day-02-eve.md](day-02-eve.md) | Final report: IG 224 views (31% watched, 28.9% skip), YT 6 views, no comments; tests: reveal by 8 s, ~35 s length; top topic Lincoln patent; confidence low |
 | 2 | 2026-12-13 | Eve (am) | #1 | [day-02-eve-am.md](day-02-eve-am.md) | Morning pass: pilot at 224 IG views / 4 YT views (noise); best practices favour 15–35 s; topics: Lincoln patent, swing patent, Twain strap |
 | 2 | 2026-12-13 | Standup | – | [standups/day-02-standup.md](standups/day-02-standup.md) | Daily standup: pilot #1 live; Eve and Solaris due today; nothing waiting on Abhinav |
