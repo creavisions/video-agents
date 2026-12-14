@@ -1,0 +1,15 @@
+# shot list (start s · image · line)
+0.00  01_chambers         One US president holds a patent. (hook card "A PRESIDENT'S PATENT")
+2.17  02_fig1_circle      It's for a boat with water wings. (red circle on chambers, reveal)
+4.26  03_name             In 1849, Abraham Lincoln
+7.48  04_header           was granted US patent 6,469.
+10.83 05_fig1             The problem: riverboats stuck on sandbars.
+13.97 08_fig3             His fix: air chambers on the hull,
+16.77 07_rubber           made of india-rubber cloth.
+18.55 09_expanded         Turn one shaft and the chambers expand, fill with air,
+22.20 05_fig1             and lift the boat over, cargo and all.
+24.87 06_fig2             Turn it back, and they fold neatly away. (Fig. 2 = contracted)
+27.92 11_armbands         Armbands for a steamboat... (two red circles)
+31.51 12_sheet            His patent model sits in the Smithsonian.
+34.20 01_chambers         Genius, or should he have stuck to politics? (loops to first frame; end card from 36.0)
+Source images: Google Patents US6469A drawings page 1 and specification page (public domain).

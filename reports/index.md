@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 3 | 2026-12-14 | Kraetos | #2 | [day-03-kraetos.md](day-03-kraetos.md) | Video #2 "One US president holds a patent" (Lincoln, US 6,469) live on YouTube and Instagram; 37.8 s, reveal at 2.2 s; voice 1,032/10,000 |
 | 3 | 2026-12-14 | Standup | – | [standups/day-03-standup.md](standups/day-03-standup.md) | Daily standup: #2 (Lincoln patent) approved 13 Dec 21:07, Kraetos produces at 09:11; Eve and Solaris nothing due; nothing waiting on Abhinav |
 | 2 | 2026-12-13 | Solaris | #2 | [day-02-solaris.md](day-02-solaris.md) | Proposal emailed: video #2 Lincoln's patent (US 6,469, 1849), hook "One US president holds a patent"; tests: reveal by 8 s, ~35 s; #2 logged as Archive Pop baseline |
 | 2 | 2026-12-13 | Eve | #1 | [day-02-eve.md](day-02-eve.md) | Final report: IG 224 views (31% watched, 28.9% skip), YT 6 views, no comments; tests: reveal by 8 s, ~35 s length; top topic Lincoln patent; confidence low |
