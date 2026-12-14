@@ -110,3 +110,9 @@ scheduled_tasks:                # claude.ai scheduled tasks (cloud), created 202
   kraetos: trig_01NrN6cG3uz2nKW4ypdAutuJ         # daily 09:11, 13:11, 20:11
   standup: trig_013aAcryrSyyjhdGBoFWaCN8         # daily 08:36
   note: "each run checks state and exits if nothing is due; delete these after 2027-01-10"
+
+vidiq:
+  account: kraetos.creavisions@gmail.com
+  plan: free                    # 150 credits/month, resets 2027-01-14
+  max_paid_calls_per_report_day: 2   # outliers + keyword_research, 5 credits each
+  never_use: [generate_video, voiceover_generate, image_generate, generate_music, generate_thumbnail, compose]
