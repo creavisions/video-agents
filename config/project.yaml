@@ -24,7 +24,7 @@ schedule:                       # Europe/Amsterdam; each run checks state first 
   eve_evening: "17:13"
   solaris: "19:07"
   standup: "08:36"              # daily standup email, docs/standup.md
-  kraetos: ["09:11", "13:11", "20:11"]
+  kraetos: ["09:11", "13:11", "20:11"]   # 13:11 also runs the daily engagement routine (docs/engagement.md)
 
 email:
   sender: kraetos.creavisions@gmail.com

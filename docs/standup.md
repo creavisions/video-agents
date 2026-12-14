@@ -8,6 +8,8 @@ For each of **Kraetos**, **Eve** and **Solaris**, three lines:
 2. **Today:** what the run protocol says is due for them today (`docs/run-protocol.md`), with times.
 3. **Blockers:** failures, missing approvals, data gaps, budget limits. "None" if nothing.
 
+Kraetos' "Yesterday" includes the engagement pass (replies sent, playlist adds) from `reports/engagement/`.
+
 Then one "at a glance" line: videos live out of 14, voice characters used, and whether anything is waiting on Abhinav.
 
 Rules:

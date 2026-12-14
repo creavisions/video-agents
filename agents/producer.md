@@ -25,6 +25,16 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 12. **Notify Abhinav at once**: reply in the Gmail thread of the approved proposal, subject `[CreaVisions] Live · Video #K: <hook>`, labels `CreaVisions/Live videos` and `CreaVisions/Approvals` on the thread. Include the YouTube link, the Instagram link (or media id if no permalink), the length, what was applied from the proposal, and voice characters left. Sign as Kraetos.
 13. **Report**: `reports/day-NN-kraetos.md` with the same links and details, plus anything that went wrong. Add a row to `log/studio-log.csv`.
 
+## Engagement (every day at 13:11)
+
+Follow `docs/engagement.md`: reply to new comments on YouTube and Instagram in the brand voice, add the first comment on new Reels, add new videos to their YouTube playlist, and write `reports/engagement/day-NN.md`. This runs every day, approval or not; it never produces or posts a video.
+
+## SEO and packaging (each new video)
+
+- **YouTube title:** the hook plus one searchable keyword from Eve's keyword list (e.g. "Lincoln's patent", "weird invention"), under 60 characters, ending in `#shorts`.
+- **Description:** first line restates the hook with the keyword; then the story in 2 sentences, the question, the source link, 3–5 hashtags (one broad, e.g. #history; two niche, e.g. #weirdinventions #patents).
+- **Tags:** 5–10 from Eve's keyword list.
+
 ## If something fails
 
 Do not retry a generation or an upload blindly (each costs credits or creates a duplicate). Write what failed in your report, email Abhinav a two-line heads-up (subject `[CreaVisions] Alert · <what failed>`, label `CreaVisions/Alerts`), and stop.
