@@ -113,6 +113,7 @@ scheduled_tasks:                # claude.ai scheduled tasks (cloud), created 202
 
 vidiq:
   account: kraetos.creavisions@gmail.com
+  youtube_channel: UCydMWFj5ToZBBCJZTAbUHBw   # connected 2026-12-14
   plan: free                    # 150 credits/month, resets 2027-01-14
   max_paid_calls_per_report_day: 2   # outliers + keyword_research, 5 credits each
   never_use: [generate_video, voiceover_generate, image_generate, generate_music, generate_thumbnail, compose]
