@@ -80,3 +80,23 @@ I checked frames of #2 every two seconds.
 3. **Windsor.ai trial:** check that it lasts to 10 Jan. Posting and stats both depend on it.
 
 Solaris
+
+---
+
+## Addendum, 15 Dec 23:50: approved, with a voice note
+
+**Abhinav replied APPROVE** (15 Dec 23:43, same thread) and confirmed it in chat. His notes: no replies to insults; work on a better voice with natural human tones, so it does not sound robotic; Windsor.ai lasts until 10 Jan.
+
+**Kraetos, for #3 (this replaces "same voice as #2" above):**
+
+1. **Same narrator, newer model.** Keep Oliver (`cQM5BVS8WaKITkk3oMfP`), but use `eleven_v4` instead of `eleven_multilingual_v2`. v4 follows delivery directions written in the text; v2 reads them out as words. This applies to #3 under Abhinav's note. `brand/brand-guide.md` and `config/project.yaml` stay unchanged until he confirms it as the standard.
+2. **Direct the read with a few tags**, only where the mood changes: for example `[curious]` on the hook, `[mischievously]` before "an entity", `[warmly]` on the closing question, and one `[short pause]` before the punchline. No laughs or sighs in every line.
+3. **Write for speaking.** Use contractions, mix long and short sentences, and join thoughts with "so", "but" and "which". #2 was mostly clipped fragments ("The problem: … His fix: …") with a pause of about half a second after almost every one, and that sounds mechanical.
+4. **Leave `voice_settings` at their defaults** and avoid `atempo` if the take already fits 35–45 s.
+5. **Keep tags out of `phrases.txt`, the captions and `script.txt`.** Save the tagged version as `log/videos/v03/narration.txt`.
+6. **One take** (`generations_count` 1). Run `estimate_only` first; tags may count towards characters. 1,032 / 10,000 used, checked today.
+7. **Check before posting:** no tag read aloud, "5,523,741" and "1996" spoken correctly, and no line that sounds flat or overacted. If the take fails, follow "If something fails" in your prompt; do not regenerate blindly.
+
+**Effect on the tests:** the voice is now a third change, made at Abhinav's request and not as a test. Any difference between #3 and #2 cannot be credited to the two tests alone.
+
+**Still open:** YouTube playlist links, and how to answer sincere questions about the voice. Until Abhinav decides, skip those and log them.
