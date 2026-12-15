@@ -83,7 +83,7 @@ Solaris
 
 ---
 
-## Addendum, 15 Dec 23:50: approved, with a voice note
+## Addendum, 15 Dec 23:45: approved, with a voice note
 
 **Abhinav replied APPROVE** (15 Dec 23:43, same thread) and confirmed it in chat. His notes: no replies to insults; work on a better voice with natural human tones, so it does not sound robotic; Windsor.ai lasts until 10 Jan.
 
@@ -99,4 +99,4 @@ Solaris
 
 **Effect on the tests:** the voice is now a third change, made at Abhinav's request and not as a test. Any difference between #3 and #2 cannot be credited to the two tests alone.
 
-**Still open:** YouTube playlist links, and how to answer sincere questions about the voice. Until Abhinav decides, skip those and log them.
+**Still open:** YouTube playlist links. Skip and log questions about the AI voice (Abhinav, 15 Dec).
