@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 4 | 2026-12-15 | Eve | #2 | [day-04-eve.md](day-04-eve.md) | Final report: #2 flat at 102 YT / 107 IG views; IG skip 55%, 26% watched; both tests inconclusive; next tests: open-loop first line, closing question about someone you know; top topic Santa Claus Detector (patent checked); confidence low |
 | 4 | 2026-12-15 | Kraetos (engagement) | #1, #2 | [engagement/day-04.md](engagement/day-04.md) | First engagement pass: 1 YouTube comment (criticises AI narration) skipped and flagged, 0 on Instagram; no replies; playlist ids needed from Abhinav |
 | 4 | 2026-12-15 | Eve (am) | #2 | [day-04-eve-am.md](day-04-eve-am.md) | Morning pass: #2 at 100 YT / 107 IG views (noise); IG skip 55% vs 29% for the pilot; first comment criticises AI narration; topics: Santa Claus Detector, Bubble Wrap, pigeon missile |
 | 4 | 2026-12-15 | Standup | – | [standups/day-04-standup.md](standups/day-04-standup.md) | Daily standup: #2 (Lincoln patent) live since 14 Dec; Eve reports on #2 at 10:14 and 17:13, Solaris proposes #3 at 19:07, first engagement pass 13:11; nothing waiting on Abhinav |
