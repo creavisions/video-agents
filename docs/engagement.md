@@ -23,6 +23,8 @@ On the day a video goes live, post one comment on the Reel with Instagram `creat
 
 ## 3. Playlists (YouTube)
 
+**Paused (Abhinav, 15 Dec 2026).** Skip this section and do not report missing playlists as a blocker, in the log, the standup or emails. Solaris raises it again after about 6 videos. The steps below apply only once Abhinav restarts playlists.
+
 Add each new video to its content-pillar playlist with `add_video_to_playlist`. Find the playlist ids by reading `playlist_id` and `playlist_title` with get_data. Windsor can't create playlists, so Abhinav creates them once in YouTube Studio:
 
 | Playlist | Pillar |

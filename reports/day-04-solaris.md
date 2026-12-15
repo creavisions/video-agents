@@ -99,4 +99,4 @@ Solaris
 
 **Effect on the tests:** the voice is now a third change, made at Abhinav's request and not as a test. Any difference between #3 and #2 cannot be credited to the two tests alone.
 
-**Still open:** YouTube playlist links. Skip and log questions about the AI voice (Abhinav, 15 Dec).
+**Decided by Abhinav, 15 Dec:** playlists are paused until after about 6 videos, so ignore the playlist line in Packaging. Skip and log questions about the AI voice (Abhinav, 15 Dec).
