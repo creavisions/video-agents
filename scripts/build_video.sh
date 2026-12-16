@@ -15,7 +15,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 FONTS="$HERE/../brand/fonts"
 ANTON="$FONTS/Anton-Regular.ttf"
-BITTER="$FONTS/Bitter-Variable.ttf"
+BITTER="$FONTS/Bitter-Bold.ttf"   # static bold cut of Bitter-Variable (drawtext cannot pick a weight)
 PAPER=0xF3EDE0; INK=0x161616; RED=0xE63B2E; HL=0xFFD23F
 
 MUSIC="" ; NARR="" ; SRT="" ; PATENT="" ; OUT="out.mp4" ; DURS="" ; HOOK="" ; ENDQ=""
@@ -65,7 +65,7 @@ END_T=$(python3 -c "print(max($DUR-1.8,0))")
 esc() { printf '%s' "$1" | sed -e "s/\\\\/\\\\\\\\/g" -e "s/'/\\\\'/g" -e 's/:/\\:/g' -e 's/%/\\%/g'; }
 
 if [ -n "$PATENT" ]; then
-  VF="$VF,drawtext=fontfile=$ANTON:text='$(esc "$PATENT")':fontcolor=white:fontsize=46:x=(w-text_w)/2:y=170:box=1:boxcolor=$RED:boxborderw=20:enable='lt(t,$END_T)'"
+  VF="$VF,drawtext=fontfile=$BITTER:text='$(esc "$PATENT")':fontcolor=white:fontsize=44:x=(w-text_w)/2:y=170:box=1:boxcolor=$RED:boxborderw=20:enable='lt(t,$END_T)'"
 fi
 if [ -n "$HOOK" ]; then
   python3 - "$HOOK" > "$TMP/hook.txt" <<'EOF'

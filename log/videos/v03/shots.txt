@@ -1,0 +1,16 @@
+# shot list (start s · image · line)
+0.00  stocking_battery  This Christmas stocking has a battery in it. (hook card, red circle on battery 20)
+2.60  fire_empty        Guess who it's waiting for.
+4.55  sheet             It's a real US patent from 1996,
+7.62  santa_face        called the Santa Claus Detector.
+10.00 fire_left         You hang it by the fireplace
+11.36 ribbon            and run a ribbon across the opening, (red circle on ribbon 40)
+13.04 bow               so when someone tugs it,
+14.20 lights            the stocking lights up. (highlighter glow on lights 18)
+16.24 claim             But the legal claims never mention Santa. They just say it detects when
+21.00 claim_hl          "an entity enters a dwelling", (real claim text, highlighted)
+23.40 santa             which is a rather formal way to describe a man with presents.
+27.28 toe               The patent only protects how it works. (red circle on switch 30)
+29.92 two               Catching anyone is up to you.
+32.36 stocking          So who do you know who'd hang one of these? (loops to first frame; end card)
+Source images: Google Patents US5523741A, drawing sheets 1-4 and claims page (PDF page 8).
