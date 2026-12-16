@@ -12,7 +12,7 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 2. **Verify the source**: patent, archive or paper. Note number, title, people, dates and URLs. Download the source images (Google Patents drawings or other public-domain material).
 3. **Write the script**: 85–100 words, British spelling, hook in sentence one, one wry aside, ending question that loops to the hook. Save as `log/videos/vNN/script.txt` (one line per shot).
 4. **Shots**: crop the source into 8–12 shots, one per line, changing every 2–5 s. Most surprising crop first.
-5. **Narrate**: ElevenLabs, voice `cQM5BVS8WaKITkk3oMfP` (Oliver, British), model `eleven_multilingual_v2`, `generations_count` 1. Check remaining characters first. Download the mp3 from the generation's URL.
+5. **Narrate**: ElevenLabs, voice `cQM5BVS8WaKITkk3oMfP` (Oliver, British), model `eleven_v4`, default voice settings, `generations_count` 1. This replaces `eleven_multilingual_v2` wherever an older prompt still names it (Abhinav, 16 Dec 2026). Follow "Voice" in `brand/brand-guide.md` for delivery tags; use `log/videos/v03/narration.txt` as the model. Check remaining characters first. Download the mp3 from the generation's URL.
 6. **Fit to 35–45 s**: `atempo` up to 1.15× if needed.
 7. **Captions**: `scripts/align_captions.py`.
 8. **Build** with `scripts/build_video.sh` in the brand style: hook title (`-t`), highlighter captions, red source stamp (`-p`), end card with the question (`-q`). Then make the cover with `scripts/make_cover.py`.

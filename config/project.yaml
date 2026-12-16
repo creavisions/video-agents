@@ -57,7 +57,7 @@ voice:
   provider: elevenlabs
   voice_id: cQM5BVS8WaKITkk3oMfP  # Oliver, British male
   voice_name: Oliver
-  model_id: eleven_multilingual_v2
+  model_id: eleven_v4             # standard since 16 Dec 2026 (Abhinav, after video #3)
   generations_count: 1
   plan: free
   monthly_character_budget: 10000

@@ -17,9 +17,10 @@ Good neighbours to patents: forgotten inventors, odd scientific experiments, the
 
 ## Voice
 
-- **Narrator:** "Oliver", British male, ElevenLabs voice id `cQM5BVS8WaKITkk3oMfP`, model `eleven_multilingual_v2`, one take.
+- **Narrator:** "Oliver", British male, ElevenLabs voice id `cQM5BVS8WaKITkk3oMfP`, model `eleven_v4`, default voice settings, one take. Standard since 16 Dec 2026, after Abhinav preferred it in video #3.
+- **Delivery:** natural and human. Use a few direction tags where the mood changes (#3 had four: `[curious]`, `[short pause]`, `[mischievously]`, `[warmly]`). Keep tags out of captions.
 - **Pace:** lively, about 165 words per minute. If the take runs long, speed up with `atempo` (max 1.15×) rather than rewriting.
-- **Writing style:** British spelling, short sentences, one wry aside per video ("which, frankly, is a lot of effort for a hello"). No sarcasm at real people's expense.
+- **Writing style:** British spelling, written as someone would say it: contractions and a mix of short and longer sentences, not clipped fragments. One wry aside per video ("which, frankly, is a lot of effort for a hello"). No sarcasm at real people's expense.
 
 ## Look: "Archive Pop"
 
