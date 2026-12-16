@@ -8,7 +8,7 @@ A creavisions subproject: a small team of AI agents runs the **CreaVisions** sho
 | --- | --- | --- |
 | **Abhinav** | Project manager (human). Approves every video by email | – |
 | **Kraetos** | Producer: makes and posts the video after approval | [agents/producer.md](agents/producer.md) |
-| **Eve** | Analyst: stats + best-practice research, one report with recommendations | [agents/analyst.md](agents/analyst.md) |
+| **Eve** | Analyst: one daily research pass (stats, best practices, vidIQ benchmark), one report with recommendations | [agents/analyst.md](agents/analyst.md) |
 | **Solaris** | Editor-in-chief: reviews Eve's report, adds editorial and styling advice, emails the proposal | [agents/editor-in-chief.md](agents/editor-in-chief.md) |
 
 More in [team/team.md](team/team.md).
@@ -16,7 +16,7 @@ More in [team/team.md](team/team.md).
 ## Rhythm (Europe/Amsterdam)
 
 - **Post day** (planned odd days): Kraetos checks for Abhinav's APPROVE at 09:11, 13:11 and 20:11, then produces, posts and emails the live links.
-- **Report day** (the day after a post): Eve researches at 10:14 and 17:13 and writes one report with stats and recommendations; Solaris reviews it at 19:07 and emails the proposal.
+- **Report day** (the day after a post): Eve researches once at 17:13 and writes one report with stats and recommendations; Solaris reviews it at 19:07 and emails the proposal.
 - **Every day, 13:11:** Kraetos replies to comments and files new videos into playlists ([docs/engagement.md](docs/engagement.md)).
 - **Every morning, 08:36:** a standup email with each agent's yesterday / today / blockers ([docs/standup.md](docs/standup.md)).
 - **Day 29:** Eve's 30-day stats. **Day 30:** Solaris' final review.

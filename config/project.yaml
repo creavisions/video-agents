@@ -20,8 +20,7 @@ team:
   editor_in_chief: { name: Solaris, prompt: agents/editor-in-chief.md }
 
 schedule:                       # Europe/Amsterdam; each run checks state first (docs/run-protocol.md)
-  eve_morning: "10:14"
-  eve_evening: "17:13"
+  eve: "17:13"                  # one research pass + report (morning pass dropped 2026-12-16)
   solaris: "19:07"
   standup: "08:36"              # daily standup email, docs/standup.md
   kraetos: ["09:11", "13:11", "20:11"]   # 13:11 also runs the daily engagement routine (docs/engagement.md)
@@ -47,7 +46,6 @@ reports:
   folder: reports/
   index: reports/index.md
   files:
-    eve_morning: reports/day-NN-eve-am.md
     eve_report: reports/day-NN-eve.md
     solaris: reports/day-NN-solaris.md
     solaris_revision: reports/day-NN-solaris-rev.md
@@ -104,8 +102,8 @@ learning:
   wild_card_every_n_videos: 4
 
 scheduled_tasks:                # claude.ai scheduled tasks (cloud), created 2026-12-12
-  eve_morning: trig_016mB9nRxKemJDDmnzPbEy3H     # daily 10:14
-  eve_evening: trig_012iuZ7kunaZdfDUdmH9jmcj     # daily 17:13
+  eve_morning: trig_016mB9nRxKemJDDmnzPbEy3H     # DISABLED 2026-12-16
+  eve: trig_012iuZ7kunaZdfDUdmH9jmcj             # daily 17:13, research + report
   solaris: trig_014SmMraCWcXagXN2SQ8hERo         # daily 19:07
   kraetos: trig_01NrN6cG3uz2nKW4ypdAutuJ         # daily 09:11, 13:11, 20:11
   standup: trig_013aAcryrSyyjhdGBoFWaCN8         # daily 08:36

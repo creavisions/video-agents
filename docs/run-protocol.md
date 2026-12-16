@@ -18,8 +18,7 @@ The unit of work is a video `#k` (pilot = #1).
 
 | State of video #k | Who acts | Output |
 | --- | --- | --- |
-| Posted, no `day-NN-eve-am.md` for it, posted on an earlier day | Eve (morning run) | `reports/day-NN-eve-am.md` |
-| Has `eve-am`, no final Eve report | Eve (evening run) | `reports/day-NN-eve.md` |
+| Posted on an earlier day, no Eve report for it | Eve (17:13, one research pass) | `reports/day-NN-eve.md` |
 | Has final Eve report, no Solaris proposal for #k+1 | Solaris | `reports/day-NN-solaris.md` + email |
 | Proposal for #k+1 sent, Abhinav replied REJECT, no revision yet | Solaris | `reports/day-NN-solaris-rev.md` + email |
 | Proposal for #k+1 approved, #k+1 not produced | Kraetos | video #k+1, posts, `reports/day-NN-kraetos.md` |
@@ -27,7 +26,7 @@ The unit of work is a video `#k` (pilot = #1).
 Rules:
 - At most **one video posted per calendar day**, and at most **14 videos** in the whole run.
 - Kraetos never posts without an APPROVE reply from sinhabhinv@gmail.com in the thread of the latest proposal.
-- If nothing is due for your role, append one line to `log/runs.log` ("day NN 10:14 Eve: nothing due") and stop.
+- If nothing is due for your role, append one line to `log/runs.log` ("day NN 17:13 Eve: nothing due") and stop.
 - Day 29: Eve writes the 30-day stats report `reports/day-29-eve-final.md`. Day 30: Solaris emails the final review (`reports/day-30-review.md`). No production after day 28.
 
 ## 4. Finish
