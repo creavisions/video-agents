@@ -1,0 +1,20 @@
+# shot list (start s · image · line)
+0.00  strap_hook   You know the man who patented this strap. (hook card WHO PATENTED THIS?)
+2.40  buckle       Just not for straps.
+3.92  buttonhole   It buttons onto your waistcoat (red circle on the buttonhole)
+5.40  hooks        or trousers, and comes off
+6.72  both         when you change.
+7.88  name         Meet Samuel Clemens, (printed name on the patent sheet)
+9.68  twain        better known as Mark Twain.
+11.82 applied      But days after he applied, (signing date on the patent)
+13.42 rival        a rival filed (Lockwood's US 122,038, Fig. 1)
+14.60 rival_zoom   for a similar strap.
+15.74 oath         So Twain had to explain himself under oath. (words from his letter)
+18.73 strap_turn   He swore he was in bed when he decided to
+21.25 quote_bed    "invent that strap before I got up".
+24.02 patent_line  Which is awkward, since his patent says the strap's advantages (real patent text)
+27.29 patent_hl    "need no explanation". (real patent text, highlighted)
+29.44 buckle       Having an idea is one thing.
+31.28 versus       Proving when you had it is another. (both straps with application dates)
+33.60 strap_hook   So, belt or braces? (loops to first frame; end card)
+Source images: Google Patents US121992A (pages 1-2) and US122038A (page 1). Quotes: US 121,992; Mark Twain Project UCCL 00656.
