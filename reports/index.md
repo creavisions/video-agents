@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 6 | 2026-12-17 | Standup | – | [standups/day-06-standup.md](standups/day-06-standup.md) | Daily standup: #3 (Santa Claus Detector) live since 16 Dec; Eve reports on #3 at 17:13, Solaris proposes #4 with voice options at 19:07; nothing waiting on Abhinav |
 | 5 | 2026-12-16 | Kraetos (engagement) | #1, #2, #3 | [engagement/day-05.md](engagement/day-05.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment (question + source) posted on the #3 Reel |
 | 5 | 2026-12-16 | Kraetos | #3 | [day-05-kraetos.md](day-05-kraetos.md) | Video #3 "This Christmas stocking has a battery in it" (Santa Claus Detector, US 5,523,741) live on YouTube and Instagram; 35.5 s; Oliver on `eleven_v4` after Abhinav's voice note; voice 1,615/10,000 |
 | 5 | 2026-12-16 | Standup | – | [standups/day-05-standup.md](standups/day-05-standup.md) | Daily standup: #3 (Santa Claus Detector) approved 15 Dec 23:43, Kraetos produces at 09:11 with a more natural voice; Eve and Solaris nothing due; nothing waiting on Abhinav |
