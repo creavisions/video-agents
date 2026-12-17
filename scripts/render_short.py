@@ -233,7 +233,7 @@ def ass_time(t):
 
 
 def write_ass(words, path, end_t):
-    """2-4 words per card, broken at punctuation; the word being spoken turns signal red."""
+    """2-4 words per card, broken at punctuation; the word being spoken turns highlighter yellow."""
     cards, cur = [], []
     for i, w_ in enumerate(words):
         cur.append(i)
@@ -262,7 +262,7 @@ def write_ass(words, path, end_t):
             parts = []
             for k in c:
                 t = words[k][0].upper()
-                parts.append("{\\c&H2E3BE6&}" + t + "{\\c&HFFFFFF&}" if k == wi else t)
+                parts.append("{\\c&H3FD2FF&}" + t + "{\\c&HFFFFFF&}" if k == wi else t)
             pop = "{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}" if j == 0 else ""
             ev.append(f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
     open(path, "w").write(head + "\n".join(ev) + "\n")

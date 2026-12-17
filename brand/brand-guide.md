@@ -24,21 +24,22 @@ Good neighbours to patents: forgotten inventors, odd scientific experiments, the
 
 ## Look: "Archive Pop" v2 (from video #5, Abhinav 17 Dec 2026)
 
-Real archive drawings brought to life on printed paper. Three colours only, one fixed job for each kind of text, nothing random.
+Real archive drawings brought to life on printed paper. Four colours only, one fixed job for each, nothing random.
 
 | Element | Spec |
 | --- | --- |
 | Paper (background) | `#F3EDE0` with fine grain and a soft vignette |
 | Ink (drawings, hook, outlines) | `#161616` |
-| Signal red (spoken word, stamp, marker, circles, arrows) | `#E63B2E` |
+| Signal red (stamp, hook marker stroke, circles, arrows, end-card question) | `#E63B2E` |
+| Highlighter yellow (the spoken word in captions, nothing else) | `#FFD23F` |
 | Font | **Anton**, upper case, for every piece of on-screen text (`brand/fonts/Anton-Regular.ttf`) |
-| Yellow | Not used any more. No text ever sits on a filled box. |
+| Boxes | No text ever sits on a filled box. |
 
 ### The type system: each role has one look, always the same
 
 | Role | Look | Where |
 | --- | --- | --- |
-| **Captions** (what Oliver says) | White Anton with an ink outline and soft shadow; the word being spoken turns signal red | Lower third, above the platform buttons |
+| **Captions** (what Oliver says) | White Anton with an ink outline and soft shadow; the word being spoken turns highlighter yellow (Abhinav, 17 Dec 2026) | Lower third, above the platform buttons |
 | **Hook** (0–2.6 s) | Ink Anton on the paper with a soft paper halo, one key word underlined by a red marker stroke that draws in | Top third |
 | **Source stamp** | Red outline rubber stamp, slightly rotated, worn ink; thumps in at 0.25 s | Top centre |
 | **Document text** (quotes, signatures, dates) | Never re-typed: show the source itself as an object and point at it with a red circle or arrow | In the drawing area |
@@ -54,7 +55,7 @@ Drawings are converted to ink on our paper (no white page edges) and shown **who
 - **swing**: the object sways slowly (hanging, turning or moving things)
 - **drift**: a slow push-in
 
-Signature details: a faint red "misprint" offset behind every drawing, red circles and arrows that draw themselves, and a cut every 2–5 s.
+Signature details: the yellow spoken word, a faint red "misprint" offset behind every drawing, red circles and arrows that draw themselves, and a cut every 2–5 s.
 
 Built by `scripts/render_short.py` from a shot spec (see its header). The old `build_video.sh` look (yellow boxes) is retired.
 
