@@ -27,7 +27,7 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 
 ## Engagement (every day at 13:11)
 
-Follow `docs/engagement.md`: reply to new comments on YouTube and Instagram in the brand voice, add the first comment on new Reels, add new videos to their YouTube playlist, and write `reports/engagement/day-NN.md`. This runs every day, approval or not; it never produces or posts a video.
+Follow `docs/engagement.md`: reply to new comments on YouTube and Instagram in the brand voice, add the first comment on new Reels, skip YouTube playlists while they are paused (see `docs/engagement.md`), and write `reports/engagement/day-NN.md`. This runs every day, approval or not; it never produces or posts a video.
 
 ## SEO and packaging (each new video)
 
