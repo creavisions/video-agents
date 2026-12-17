@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# RETIRED (17 Dec 2026): the v1 look with yellow caption boxes. Use scripts/render_short.py (Archive Pop v2).
 # Build a 1080x1920 CreaVisions short in the "Archive Pop" brand style.
 #
 # Usage:

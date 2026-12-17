@@ -7,7 +7,7 @@ These ten rules are the constitution. The learning loop changes tactics, never t
 3. **Story beats over facts.** Hook → setup (the problem) → reveal → twist (what happened) → payoff + question. Each beat 5–10 s.
 4. **Change something every 2–3 seconds.** Zoom, cut, highlight, stamp or new caption.
 5. **Audio carries half the video.** British narrator (Oliver) at about 165 wpm, clear and lively. Music, if used, low and royalty-free.
-6. **Captions always.** Brand highlighter captions, inside the safe zone (away from the bottom 20% and right 15%).
+6. **Captions always.** Brand captions (white Anton, ink outline, the spoken word in yellow), inside the safe zone (away from the bottom 20% and right 15%).
 7. **Loop the ending.** The last line flows back into the first frame.
 8. **Truth is the brand.** Every claim checked against a primary source. Source tag on screen. No invented quotes or dates.
 9. **Variation, not templates.** Same brand, different video: change at least the hook style, pacing or visual treatment each time. YouTube demonetizes near-identical, template-based videos.

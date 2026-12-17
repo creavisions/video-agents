@@ -37,21 +37,26 @@ team/        Team page and avatars
 templates/   Eve's report, Solaris' email, script template
 ```
 
-## Build a video
+## Build a video (Archive Pop v2)
 
 ```
+# 1. word timings: ElevenLabs timestamps, or estimate them from the audio
 scripts/align_captions.py narration.wav phrases.txt captions.srt phrases.json "556,248=five hundred fifty six thousand two hundred forty eight"
-scripts/build_video.sh -n narration.wav -s captions.srt -o out.mp4 \
-    -p "US PATENT 556,248 · 1896" -t "A hat that says hello for you" -q "Would you wear one?" \
-    -d "5.30,2.64,..." shot1.png shot2.png ...
-scripts/make_cover.py shot1.png "A hat that says hello" "US PATENT 556,248 · 1896" cover.jpg --highlight HELLO
+#    -> phrases.json (shot starts) and phrases-words.json ([word, start, end])
+
+# 2. write log/videos/vNN/spec.json (narration, words, hook, hook_mark, stamp, end_line, shots with motion and callouts)
+#    format: see the header of scripts/render_short.py
+scripts/render_short.py log/videos/vNN/spec.json out.mp4
+
+# 3. cover
+scripts/make_cover.py drawing.png "A hat that says hello" "US PATENT 556,248 · 1896" cover.jpg --highlight HELLO
 ```
 
-`phrases.txt` holds one line per shot; shot durations come from the phrase starts in `phrases.json`.
+The look (animated whole drawings, white captions with the spoken word in yellow, red stamp, red marker under the hook) is defined in `brand/brand-guide.md`. `scripts/build_video.sh` is the retired v1 look, kept only for reference.
 
 ## Requirements
 
-- ffmpeg 6+ with libx264 and libass; Python 3 with Pillow
+- ffmpeg 6+ with libx264 and libass; Python 3 with Pillow, NumPy and OpenCV (`cv2`)
 - Connectors: ElevenLabs (narration), Windsor.ai for Social Media (posting and stats), Gmail (reports)
 - Allowed domains: `patents.google.com`, `patentimages.storage.googleapis.com`, `elevenlabsusercontent.com`
 - Push access to `creavisions/video-agents` and `creavisions/assets` (public video hosting)
