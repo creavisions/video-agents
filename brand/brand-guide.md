@@ -54,7 +54,7 @@ Vintage archive material, modern punchy graphics.
 
 - **YouTube title:** the hook line, under 60 characters, ends with `#shorts`.
 - **Description / caption:** 2–3 sentences of story, the question, the source link, 3–5 hashtags.
-- Do **not** add AI labels or voice credits to YouTube or Instagram posts (owner's decision).
+- Turn on Instagram's own AI label on every Instagram post (Abhinav, 17 Dec 2026). Do **not** add an AI label on YouTube. Do **not** add voice credits or mention in captions or descriptions that the voice is AI.
 
 ## Things we never do
 

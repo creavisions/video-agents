@@ -2,7 +2,7 @@
 
 **Asked by Abhinav, 16 Dec 2026:** the #3 voice is much better, but still seems generic. Recommend example voices that would make the channel unique, in Solaris' evening report.
 
-**Status:** shortlist only. Oliver on `eleven_v4` stays the narrator until Abhinav picks another voice.
+**Status (Abhinav, 17 Dec 2026):** keep using Oliver on `eleven_v4`. These voices are saved as references for later; don't propose them again unless he asks.
 
 All five are in the ElevenLabs library. Descriptions come from their listings; no agent has judged them by ear. Cost estimates for Ewan and Timothy on `eleven_v4` came to 72 characters for a 72-character line, the same rate as Oliver. The others were not estimated.
 

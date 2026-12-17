@@ -15,7 +15,7 @@ These ten rules are the constitution. The learning loop changes tactics, never t
 
 ## Platform rules
 
-- No AI labels and no voice credits on posts (owner's decision).
+- Instagram: turn on Instagram's AI label on every post (Abhinav, 17 Dec 2026). YouTube: no AI label. No voice credits, and no mention that the voice is AI, on either platform.
 - Never copy other creators' clips or imitate a real person's voice.
 - Instagram Reels: same vertical file, deliberate cover frame, 3–5 relevant hashtags.
 

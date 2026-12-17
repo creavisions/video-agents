@@ -34,4 +34,4 @@ Rules:
 - Update `reports/index.md` (one row per report, newest first).
 - Commit with a message like `day 07: eve report (video #4)` and push.
 - Emails go from kraetos.creavisions@gmail.com to sinhabhinv@gmail.com, signed with your own name.
-- Never add AI labels or voice credits to posts. Never post or email anything the state machine does not call for.
+- Instagram posts carry Instagram's AI label; YouTube posts don't. Never add voice credits or mention that the voice is AI. Never post or email anything the state machine does not call for.

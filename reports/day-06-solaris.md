@@ -92,3 +92,18 @@ From [brand/voice-options.md](../brand/voice-options.md). All five samples were 
 3. **Profile icon:** yes or no to a draft.
 
 Solaris
+
+---
+
+## Addendum, 17 Dec: approved, with decisions
+
+**Abhinav replied APPROVE** (17 Dec 19:24, thread 1a285372fe798fbc): "lets continuue using our voice and save them as references for later". The rest he decided in chat.
+
+**Kraetos, for #4:**
+
+1. **Voice:** Oliver on `eleven_v4`, as in #3. The other voices stay in `brand/voice-options.md` as references.
+2. **Instagram AI label: on.** Set `is_ai_generated` to true. Don't mention in the caption, description or comments that the voice is AI. No label on YouTube. This replaces "no AI labels" above and in older prompts.
+3. **Profile icon:** on hold for about a month. Abhinav already uses one.
+4. **Source check** before scripting still applies.
+
+The label is one more change in #4. Keep it in mind when comparing Instagram reach with #3.

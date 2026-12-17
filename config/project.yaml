@@ -73,7 +73,8 @@ video:
   brand_guide: brand/brand-guide.md
 
 disclosure:
-  instagram_ai_label: false     # owner's decision
+  instagram_ai_label: true      # Abhinav, 17 Dec 2026, from video #4
+  youtube_ai_label: false       # owner's decision
   voice_credit: false           # owner's decision
 
 accounts:

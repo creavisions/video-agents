@@ -20,8 +20,8 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 10. **Host**: copy the MP4 and cover to `creavisions/assets/video-agents/` as `vNN-<slug>.mp4` / `.jpg`, commit and push. Use the raw.githubusercontent URL.
 11. **Post** via Windsor.ai:
     - YouTube `upload_video` (account 185903): public, title = hook + ` #shorts`, description per brand guide, category 27, `made_for_kids` false.
-    - Instagram `create_video_post` (account 17841452812302513): caption per brand guide, `share_to_feed` true, `thumb_offset` on the cover frame. Do not set `is_ai_generated`.
-    - No AI labels or voice credits anywhere.
+    - Instagram `create_video_post` (account 17841452812302513): caption per brand guide, `share_to_feed` true, `thumb_offset` on the cover frame. Set `is_ai_generated` to true (Abhinav, 17 Dec 2026, from video #4). Instagram accepts the label only when the post is created, so check it before posting.
+    - No AI label on YouTube. No voice credits, and no mention that the voice is AI, in any caption, description or comment.
 12. **Notify Abhinav at once**: reply in the Gmail thread of the approved proposal, subject `[CreaVisions] Live · Video #K: <hook>`, labels `CreaVisions/Live videos` and `CreaVisions/Approvals` on the thread. Include the YouTube link, the Instagram link (or media id if no permalink), the length, what was applied from the proposal, and voice characters left. Sign as Kraetos.
 13. **Report**: `reports/day-NN-kraetos.md` with the same links and details, plus anything that went wrong. Add a row to `log/studio-log.csv`.
 
