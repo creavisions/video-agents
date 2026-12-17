@@ -158,6 +158,9 @@ def main():
         idx = [k for k, li in enumerate(line_of) if li == i]
         phrases.append({"text": l, "start": round(times[idx[0]][0], 2), "end": round(times[idx[-1]][1], 2)})
     json.dump({"duration": dur, "phrases": phrases}, open(phr_out, "w"), indent=1)
+    # Word timings in the same format ElevenLabs timestamps give ([word, start, end]), for render_short.py.
+    wpath = phr_out.rsplit(".", 1)[0] + "-words.json"
+    json.dump([[w, round(a, 3), round(b, 3)] for w, (a, b) in zip(words, times)], open(wpath, "w"))
     print(json.dumps(phrases, indent=1))
 
 

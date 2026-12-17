@@ -22,33 +22,52 @@ Good neighbours to patents: forgotten inventors, odd scientific experiments, the
 - **Pace:** lively, about 165 words per minute. If the take runs long, speed up with `atempo` (max 1.15×) rather than rewriting.
 - **Writing style:** British spelling, written as someone would say it: contractions and a mix of short and longer sentences, not clipped fragments. One wry aside per video ("which, frankly, is a lot of effort for a hello"). No sarcasm at real people's expense.
 
-## Look: "Archive Pop"
+## Look: "Archive Pop" v2 (from video #5, Abhinav 17 Dec 2026)
 
-Vintage archive material, modern punchy graphics.
+Real archive drawings brought to life on printed paper. Three colours only, one fixed job for each kind of text, nothing random.
 
 | Element | Spec |
 | --- | --- |
-| Paper (background) | `#F3EDE0` |
-| Ink (text, lines) | `#161616` |
-| Signal red (stamps, circles, arrows) | `#E63B2E` |
-| Highlighter (caption box) | `#FFD23F` |
-| Title and caption font | **Anton**, upper case (`brand/fonts/Anton-Regular.ttf`) |
-| Label and stamp font | **Bitter**, bold (`brand/fonts/Bitter-Variable.ttf`) |
+| Paper (background) | `#F3EDE0` with fine grain and a soft vignette |
+| Ink (drawings, hook, outlines) | `#161616` |
+| Signal red (spoken word, stamp, marker, circles, arrows) | `#E63B2E` |
+| Font | **Anton**, upper case, for every piece of on-screen text (`brand/fonts/Anton-Regular.ttf`) |
+| Yellow | Not used any more. No text ever sits on a filled box. |
 
-### Signature elements (every video)
+### The type system: each role has one look, always the same
 
-1. **Hook title card** (0–2.5 s): 2–6 words in Anton over the most surprising crop.
-2. **Highlighter captions**: Anton, ink on a yellow box, 2–4 words per card, centred in the lower-middle safe zone.
-3. **Red stamp**: the source tag ("US PATENT 556,248 · 1896") in Bitter on a red stamp at top.
-4. **Red circle or arrow** on the key part at the reveal.
-5. **End card** (last 1.5 s): "CREAVISIONS" wordmark plus the comment question.
+| Role | Look | Where |
+| --- | --- | --- |
+| **Captions** (what Oliver says) | White Anton with an ink outline and soft shadow; the word being spoken turns signal red | Lower third, above the platform buttons |
+| **Hook** (0–2.6 s) | Ink Anton on the paper with a soft paper halo, one key word underlined by a red marker stroke that draws in | Top third |
+| **Source stamp** | Red outline rubber stamp, slightly rotated, worn ink; thumps in at 0.25 s | Top centre |
+| **Document text** (quotes, signatures, dates) | Never re-typed: show the source itself as an object and point at it with a red circle or arrow | In the drawing area |
+| **End card** | CREAVISIONS in ink, red rule, the question in red | Centre |
+
+### Motion: the drawings are the actors
+
+Drawings are converted to ink on our paper (no white page edges) and shown **whole, at natural size**: no tight crops, push-ins of at most 6 %. Every shot gets one motion:
+
+- **draw**: the line art inks itself in (great for the hook and reveals)
+- **pop**: the object springs in and settles
+- **slide**: the object slides in from the right
+- **swing**: the object sways slowly (hanging, turning or moving things)
+- **drift**: a slow push-in
+
+Signature details: a faint red "misprint" offset behind every drawing, red circles and arrows that draw themselves, and a cut every 2–5 s.
+
+Built by `scripts/render_short.py` from a shot spec (see its header). The old `build_video.sh` look (yellow boxes) is retired.
 
 ### Thumbnails and covers (1080×1920, also used as the Reel cover)
 
-- 3–5 words in Anton, max 2 lines, one word on the highlighter.
-- The single most surprising crop of the source image, large.
+- 3–5 words in Anton, max 2 lines, one word with the red marker stroke (`scripts/make_cover.py`).
+- The single most surprising drawing, large and whole.
 - Red stamp with the year.
 - Must read at 15% size on a phone grid.
+
+### Later option (needs budget)
+
+Fully animated or AI-generated objects (vidIQ or ElevenLabs video generation) would cost credits per clip. Raise it at the Day 30 review, not before.
 
 ## Captions and descriptions
 

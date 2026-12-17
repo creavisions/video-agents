@@ -4,7 +4,7 @@
 Usage:
   make_cover.py source_crop.png "A HAT THAT SAYS HELLO" "US PATENT 556,248 · 1896" out.jpg [--highlight HELLO]
 
-The first word given to --highlight (or the last word of the title) sits on the yellow highlighter.
+The --highlight word (or the last word of the title) gets the red marker stroke, as in the video's hook.
 """
 import argparse
 import os
@@ -50,7 +50,7 @@ def main():
             wl = d.textlength(wd + " ", font=anton)
             if wd.strip(".,!?") == hl:
                 bw = d.textlength(wd, font=anton)
-                d.rectangle([x - 14, y + 18, x + bw + 14, y + 178], fill=HL)
+                d.rectangle([x - 4, y + 178, x + bw + 4, y + 196], fill=RED)   # red marker stroke, no box
             d.text((x, y), wd, font=anton, fill=INK)
             x += wl
         y += 190

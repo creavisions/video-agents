@@ -19,7 +19,7 @@ Every day of the run, Kraetos spends the 13:11 check on the community, whether o
 
 ## 2. First comment on new videos (Instagram)
 
-On the day a video goes live, post one comment on the Reel with Instagram `create_comment`: the question from the end card plus the source link. YouTube's API can't add a top-level comment or pin one, so on YouTube the question and source stay in the description.
+Kraetos posts this **in the same run as the video, straight after posting** (producer step 12). The engagement pass only checks it is there and posts it if that step failed. It is one comment on the Reel with Instagram `create_comment`: the question from the end card plus the source link. YouTube's API can't add a top-level comment or pin one, so on YouTube the question and source stay in the description.
 
 ## 3. Playlists (YouTube)
 
