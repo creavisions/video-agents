@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 6 | 2026-12-17 | Eve | #3 | [day-06-eve.md](day-06-eve.md) | #3 is the first video past 500 views: 1,266 IG / 136 YT; IG skip 30.5% (vs 55.3% for #2), 42% watched; open loop = first provisional win, closing question failed (0 shares, 0 viewer comments); top topic Mark Twain's strap (anniversary 19 Dec), backup first Christmas card; flags Instagram's 2 Dec AI-label rule for Abhinav; confidence medium on the result, low on the cause |
 | 6 | 2026-12-17 | Kraetos (engagement) | #1, #2, #3 | [engagement/day-06.md](engagement/day-06.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; no first comment due |
 | 6 | 2026-12-17 | Standup | – | [standups/day-06-standup.md](standups/day-06-standup.md) | Daily standup: #3 (Santa Claus Detector) live since 16 Dec; Eve reports on #3 at 17:13, Solaris proposes #4 with voice options at 19:07; nothing waiting on Abhinav |
 | 5 | 2026-12-16 | Kraetos (engagement) | #1, #2, #3 | [engagement/day-05.md](engagement/day-05.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment (question + source) posted on the #3 Reel |
