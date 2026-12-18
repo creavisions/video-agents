@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 7 | 2026-12-18 | Eve | #4 | [day-07-eve.md](day-07-eve.md) | #4 at ~21 h: 195 IG / 49 YT views (under the 500 floor); IG skip 32.3% (target under 40% met, not counted as a win), but only 29% watched vs 42% for #3; no viewer comments; tests for #5: a second open question, morning posting; top topic first commercial Christmas card (1843, live by ~22 Dec), backups first electric Christmas tree and Bubble Wrap; flags: temperance outrage is hearsay, card image licence unsolved; confidence low on cause |
 | 7 | 2026-12-18 | Kraetos (engagement) | #1, #2, #3, #4 | [engagement/day-07.md](engagement/day-07.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment on the #4 Reel already in place |
 | 7 | 2026-12-18 | Standup | – | [standups/day-07-standup.md](standups/day-07-standup.md) | Daily standup: #4 (Mark Twain's strap) live since 17 Dec; Eve reports on #4 at 17:13, Solaris proposes #5 at 19:07; nothing waiting on Abhinav |
 | 6 | 2026-12-17 | Kraetos | #4 | [day-06-kraetos.md](day-06-kraetos.md) | Video #4 "You know the man who patented this strap" (Mark Twain, US 121,992) live on YouTube and Instagram; 36.8 s; both quotes confirmed in the sources; Instagram AI label on; posted ~20:17; first Reel comment due in the 18 Dec 13:11 run; voice 2,208/10,000 |
