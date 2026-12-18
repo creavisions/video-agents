@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 7 | 2026-12-18 | Solaris | #5 | [day-07-solaris.md](day-07-solaris.md) | Proposal emailed: video #5 first commercial Christmas card (1843), hook "This exists because one man was behind on his Christmas post."; one test: a second open question settled in the last 8 s; condition: a card scan with a stated free licence, otherwise Bubble Wrap (US 3,142,599, patent opened) under the same approval; card live by 23 Dec |
 | 7 | 2026-12-18 | Eve | #4 | [day-07-eve.md](day-07-eve.md) | #4 at ~21 h: 195 IG / 49 YT views (under the 500 floor); IG skip 32.3% (target under 40% met, not counted as a win), but only 29% watched vs 42% for #3; no viewer comments; tests for #5: a second open question, morning posting; top topic first commercial Christmas card (1843, live by ~22 Dec), backups first electric Christmas tree and Bubble Wrap; flags: temperance outrage is hearsay, card image licence unsolved; confidence low on cause |
 | 7 | 2026-12-18 | Kraetos (engagement) | #1, #2, #3, #4 | [engagement/day-07.md](engagement/day-07.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment on the #4 Reel already in place |
 | 7 | 2026-12-18 | Standup | – | [standups/day-07-standup.md](standups/day-07-standup.md) | Daily standup: #4 (Mark Twain's strap) live since 17 Dec; Eve reports on #4 at 17:13, Solaris proposes #5 at 19:07; nothing waiting on Abhinav |
