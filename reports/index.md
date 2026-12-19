@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 8 | 2026-12-19 | Kraetos (engagement) | #1, #2, #3, #4, #5 | [engagement/day-08.md](engagement/day-08.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment on the #5 Reel already in place |
 | 8 | 2026-12-19 | Kraetos | #5 | [day-08-kraetos.md](day-08-kraetos.md) | Video #5 "This exists because one man was behind on his Christmas post" (first commercial Christmas card, 1843) live on YouTube and Instagram; 37.3 s; first in Archive Pop v2; card scan labelled public domain by Smithsonian and NYPL; Instagram AI label on; first Reel comment posted (18440296384150376); hook clipping fixed in render_short.py; voice 2,838/10,000 |
 | 8 | 2026-12-19 | Standup | – | [standups/day-08-standup.md](standups/day-08-standup.md) | Daily standup: #5 (first commercial Christmas card, fallback Bubble Wrap) approved 18 Dec 22:59, Kraetos produces at 09:11 once a card image with a free licence is found; Eve and Solaris nothing due; nothing waiting on Abhinav |
 | 7 | 2026-12-18 | Solaris | #5 | [day-07-solaris.md](day-07-solaris.md) | Proposal emailed: video #5 first commercial Christmas card (1843), hook "This exists because one man was behind on his Christmas post."; one test: a second open question settled in the last 8 s; condition: a card scan with a stated free licence, otherwise Bubble Wrap (US 3,142,599, patent opened) under the same approval; card live by 23 Dec |
