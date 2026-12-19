@@ -129,9 +129,9 @@ def text_sprite(lines, font_path, size, fill, stroke=0, stroke_fill=None, spacin
     f = ImageFont.truetype(font_path, size)
     probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     boxes = [probe.textbbox((0, 0), l, font=f, stroke_width=stroke) for l in lines]
-    w = max(b[2] - b[0] for b in boxes) + 20
+    w = max(b[2] - b[0] for b in boxes) + 80                # side room for the halo
     lh = size + spacing
-    im = Image.new("RGBA", (w, lh * len(lines) + 20), (0, 0, 0, 0))
+    im = Image.new("RGBA", (w, lh * len(lines) + 20 + int(size * 0.4)), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     pos = []
     for i, (l, b) in enumerate(zip(lines, boxes)):
@@ -165,7 +165,7 @@ def make_hook(text, mark):
                 if w_.strip(".,!?").upper() == mark.upper():
                     pre = " ".join(words[:i]) + (" " if i else "")
                     x0 = x + d.textlength(pre, font=f)
-                    mark_box = (x0 - 4, y + 128 + 10, x0 + d.textlength(w_, font=f) + 4, y + 128 + 26)
+                    mark_box = (x0 - 4, y + 128 + 26, x0 + d.textlength(w_, font=f) + 4, y + 128 + 40)
     a = np.array(im)
     halo = cv2.dilate(a[..., 3], np.ones((25, 25), np.uint8))
     halo = cv2.GaussianBlur(halo, (0, 0), 9).astype(np.float32)

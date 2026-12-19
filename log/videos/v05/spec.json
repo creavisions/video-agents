@@ -1,0 +1,135 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "He was behind on his post",
+ "hook_mark": "behind",
+ "stamp": "COLE'S DIARY · 17 DEC 1843",
+ "end_line": "Card or text?",
+ "shots": [
+  {
+   "image": "pile.png",
+   "start": 0,
+   "motion": "draw"
+  },
+  {
+   "image": "env_open.png",
+   "start": 2.75,
+   "motion": "pop"
+  },
+  {
+   "image": "desk.png",
+   "start": 4.1,
+   "motion": "slide"
+  },
+  {
+   "image": "pile.png",
+   "start": 6.2,
+   "motion": "pop"
+  },
+  {
+   "image": "env_front.png",
+   "start": 8.92,
+   "motion": "swing"
+  },
+  {
+   "image": "card.png",
+   "start": 10.2,
+   "motion": "draw"
+  },
+  {
+   "image": "desk.png",
+   "start": 12.35,
+   "motion": "drift"
+  },
+  {
+   "image": "card.png",
+   "start": 14.1,
+   "motion": "slide"
+  },
+  {
+   "image": "card.png",
+   "start": 16.0,
+   "motion": "pop"
+  },
+  {
+   "image": "card_stack.png",
+   "start": 19.88,
+   "motion": "pop"
+  },
+  {
+   "image": "card.png",
+   "start": 22.35,
+   "motion": "drift",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.24,
+     "y": 0.03,
+     "from": [
+      0.1,
+      -0.16
+     ],
+     "at": 0.15
+    },
+    {
+     "type": "arrow",
+     "x": 0.59,
+     "y": 0.97,
+     "from": [
+      0.45,
+      1.16
+     ],
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "pen_diag.png",
+   "start": 23.95,
+   "motion": "swing"
+  },
+  {
+   "image": "card.png",
+   "start": 26.4,
+   "motion": "drift",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.5625,
+     "y": 0.41,
+     "r": 0.085,
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "image": "card_loupe.png",
+   "start": 27.5,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.441,
+     "y": 0.817,
+     "r": 0.085,
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "image": "card_stack.png",
+   "start": 31.72,
+   "motion": "slide"
+  },
+  {
+   "image": "env_open.png",
+   "start": 33.55,
+   "motion": "swing"
+  },
+  {
+   "image": "pile.png",
+   "start": 34.95,
+   "motion": "drift"
+  }
+ ]
+}
