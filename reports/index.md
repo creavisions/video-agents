@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 9 | 2026-12-20 | Kraetos (engagement) | #1, #2, #3, #4, #5 | [engagement/day-09.md](engagement/day-09.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment on the #5 Reel already in place |
 | 9 | 2026-12-20 | Standup | – | [standups/day-09-standup.md](standups/day-09-standup.md) | Daily standup: #5 (first commercial Christmas card) live since 19 Dec; Eve reports on #5 at 17:13, Solaris proposes #6 at 19:07; nothing waiting on Abhinav |
 | 8 | 2026-12-19 | Kraetos (engagement) | #1, #2, #3, #4, #5 | [engagement/day-08.md](engagement/day-08.md) | Engagement pass: no new comments on YouTube or Instagram, no replies; first comment on the #5 Reel already in place |
 | 8 | 2026-12-19 | Kraetos | #5 | [day-08-kraetos.md](day-08-kraetos.md) | Video #5 "This exists because one man was behind on his Christmas post" (first commercial Christmas card, 1843) live on YouTube and Instagram; 37.3 s; first in Archive Pop v2; card scan labelled public domain by Smithsonian and NYPL; Instagram AI label on; first Reel comment posted (18440296384150376); hook clipping fixed in render_short.py; voice 2,838/10,000 |
