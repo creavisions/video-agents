@@ -1,21 +1,19 @@
 #!/usr/bin/env python3
-"""Make a CreaVisions cover / thumbnail (1080x1920 JPEG) in the Archive Pop style.
+"""Make a CreaVisions cover / thumbnail (1080x1920 JPEG) in the Archive Pop v2 look.
 
 Usage:
-  make_cover.py source_crop.png "A HAT THAT SAYS HELLO" "US PATENT 556,248 · 1896" out.jpg [--highlight HELLO]
+  make_cover.py drawing.png "IT FAILED TWICE" "US PATENT 3,142,599 · 1964" out.jpg [--highlight TWICE] [--scale 1.08]
 
-The --highlight word (or the last word of the title) gets the red marker stroke, as in the video's hook.
+Title: ink Anton on paper, max 2 lines, one word with the red marker stroke (--highlight, or the last word).
+Stamp: red outline rubber stamp, as in the video. The drawing is inked onto the paper, with no white box.
 """
 import argparse
-import os
 import textwrap
 
-from PIL import Image, ImageDraw, ImageFont
+import cv2
+import numpy as np
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-FONTS = os.path.join(HERE, "..", "brand", "fonts")
-PAPER, INK, RED, HL = (243, 237, 224), (22, 22, 22), (230, 59, 46), (255, 210, 63)
-W, H = 1080, 1920
+import render_short as r
 
 
 def main():
@@ -25,42 +23,38 @@ def main():
     ap.add_argument("stamp")
     ap.add_argument("out")
     ap.add_argument("--highlight", default=None)
+    ap.add_argument("--scale", type=float, default=1.08)
     a = ap.parse_args()
 
-    im = Image.new("RGB", (W, H), PAPER)
-    src = Image.open(a.image).convert("RGB")
-    src.thumbnail((1000, 1180))
-    im.paste(src, ((W - src.width) // 2, 640 + (1180 - src.height) // 2))
-    d = ImageDraw.Draw(im)
+    f = r.paper_background()
+    ink, _ = r.ink_layer(a.image)
+    red, _ = r.place(ink * 0.22, a.scale, 0, 7, 220)
+    full, _ = r.place(ink, a.scale, 0, 0, 215)
+    f = f * (1 - red[..., None]) + r.RED * red[..., None]
+    f = f * (1 - full[..., None]) + r.INK * full[..., None]
 
-    anton = ImageFont.truetype(os.path.join(FONTS, "Anton-Regular.ttf"), 150)
-    bitter = ImageFont.truetype(os.path.join(FONTS, "Bitter-Variable.ttf"), 44)
-    try:
-        bitter.set_variation_by_name("Bold")
-    except Exception:
-        pass
-
-    words = a.title.upper().split()
-    hl = (a.highlight or words[-1]).upper()
-    lines = textwrap.wrap(" ".join(words), 12)[:2]
-    y = 150
-    for line in lines:
-        x = (W - d.textlength(line, font=anton)) / 2
-        for wd in line.split():
-            wl = d.textlength(wd + " ", font=anton)
-            if wd.strip(".,!?") == hl:
-                bw = d.textlength(wd, font=anton)
-                d.rectangle([x - 4, y + 178, x + bw + 4, y + 196], fill=RED)   # red marker stroke, no box
-            d.text((x, y), wd, font=anton, fill=INK)
-            x += wl
-        y += 190
-
-    sw = d.textlength(a.stamp, font=bitter)
-    sx, sy = (W - sw) / 2, 1850 - 70
-    d.rectangle([sx - 24, sy - 14, sx + sw + 24, sy + 62], fill=RED)
-    d.text((sx, sy), a.stamp, font=bitter, fill="white")
-    d.text((40, 40), "CREAVISIONS", font=ImageFont.truetype(os.path.join(FONTS, "Anton-Regular.ttf"), 44), fill=INK)
-    im.save(a.out, "JPEG", quality=90)
+    lines = textwrap.wrap(a.title.upper(), 12)
+    if len(lines) > 2:
+        raise SystemExit("title too long: 2 lines of about 12 characters at most")
+    hl = (a.highlight or a.title.split()[-1]).upper().strip(".,!?")
+    size = 200
+    probe = r.ImageDraw.Draw(r.Image.new("RGBA", (1, 1)))
+    while max(probe.textlength(l, font=r.ImageFont.truetype(r.ANTON, size)) for l in lines) > 960:
+        size -= 5
+    im, pos = r.text_sprite(lines, r.ANTON, size, r.INK_RGB + (255,), spacing=int(size * 0.28))
+    x = (r.W - im.width) / 2
+    d = r.ImageDraw.Draw(im)
+    for (lx, ly, fn), l in zip(pos, lines):
+        ws = l.split()
+        for i, w in enumerate(ws):
+            if w.strip(".,!?") == hl:
+                x0 = x + lx + d.textlength(" ".join(ws[:i]) + (" " if i else ""), font=fn)
+                y = int(190 + ly + size * 1.24)
+                cv2.rectangle(f, (int(x0 - 4), y), (int(x0 + d.textlength(w, font=fn) + 4), y + 20), r.RED.tolist(), -1)
+    r.blit(f, np.array(im), x, 190)
+    st = r.make_stamp(a.stamp)
+    r.blit(f, st, (r.W - st.shape[1]) / 2, 1640)
+    cv2.imwrite(a.out, np.clip(f, 0, 255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 92])
     print("cover", a.out)
 
 

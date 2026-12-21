@@ -1,0 +1,29 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "Rubbish at its first two jobs",
+ "hook_mark": "rubbish",
+ "stamp": "US PATENT 3,142,599 · 1964",
+ "end_line": "Pop it or save it?",
+ "shots": [
+  {"image": "sheet.png", "start": -0.2, "motion": "pop"},
+  {"image": "wallpaper.png", "start": 2.95, "motion": "slide"},
+  {"image": "curtain.png", "start": 6.4, "motion": "pop"},
+  {"image": "sheet.png", "start": 9.44, "motion": "swing"},
+  {"image": "plan.png", "start": 11.95, "motion": "slide"},
+  {"image": "wallpaper.png", "start": 14.55, "motion": "drift",
+   "callouts": [{"type": "circle", "x": 0.2, "y": 0.45, "r": 0.24, "at": 1.55}]},
+  {"image": "greenhouse.png", "start": 17.5, "motion": "slide"},
+  {"image": "greenhouse_wrapped.png", "start": 20.05, "motion": "pop",
+   "callouts": [{"type": "circle", "x": 0.35, "y": 0.625, "r": 0.25, "at": 1.05}]},
+  {"image": "computer.png", "start": 22.25, "motion": "draw"},
+  {"image": "computer_wrapped.png", "start": 25.55, "motion": "pop"},
+  {"image": "plan.png", "start": 27.8, "motion": "swing"},
+  {"image": "wallpaper.png", "start": 29.6, "motion": "slide"},
+  {"image": "greenhouse.png", "start": 30.75, "motion": "pop"},
+  {"image": "plan.png", "start": 31.85, "motion": "drift"},
+  {"image": "pop1.png", "start": 34.6, "motion": "hold"},
+  {"image": "pop2.png", "start": 35.4, "motion": "hold"},
+  {"image": "pop3.png", "start": 36.24, "motion": "hold"}
+ ]
+}

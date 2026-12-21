@@ -25,9 +25,10 @@ Motions (every one is gentle; the drawing stays whole and readable, never a tigh
   slide  the object slides in from the right, then drifts
   swing  the object sways slowly, like something hanging or turning
   drift  a slow push-in of at most 6 %
+  hold   stays exactly where a finished drift ends (for step-by-step changes to the same drawing)
 Callouts: "circle" (draws itself, red) or "arrow" (x, y = tip; "from": [x, y] = tail), in image-relative units.
 
-The type system (never mixed): captions = white Anton with an ink outline, the spoken word in signal red;
+The type system (never mixed): captions = white Anton with an ink outline, the spoken word in highlighter yellow;
 hook = ink Anton on paper with a red marker stroke; stamp = red outline rubber stamp, slightly rotated;
 document text = the source itself, shown as an object. No text sits on a filled box.
 """
@@ -121,6 +122,8 @@ def shot_state(motion, t, d):
         return drift, 3.2 * math.sin(2 * math.pi * t / 2.4), 0, 0, min(t / 0.15, 1), 1
     if motion == "draw":
         return drift, 0, 0, 0, 1, min(t / 1.0, 1)
+    if motion == "hold":
+        return 1.06, 0, 0, 0, 1, 1
     return drift, 0, 0, 0, min(t / 0.12, 1), 1  # drift
 
 
