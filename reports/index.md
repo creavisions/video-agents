@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 10 | 2026-12-21 | Kraetos | – | [engagement/day-10.md](engagement/day-10.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #6 Reel already in place; no production due |
 | 10 | 2026-12-21 | Kraetos | #6 | [day-10-kraetos.md](day-10-kraetos.md) | Video #6 "Bubble Wrap was rubbish at its first two jobs" (US 3,142,599) live on YouTube and Instagram; 39.0 s; the real patent drawings read as bubble wrap, exception not needed; tests: subject in the first frame, a chain of failures; Instagram AI label on; first Reel comment posted (18132599896912837); cover tool updated to v2; voice 3,456/10,000 |
 | 10 | 2026-12-21 | Standup | – | [standups/day-10-standup.md](standups/day-10-standup.md) | Daily standup: #6 (Bubble Wrap) approved 21 Dec 00:36, Kraetos produces at 09:11; Eve and Solaris nothing due; waiting on Abhinav: check #5 in YouTube Studio (1 view) |
 | 9 | 2026-12-20 | Solaris | #6 | [day-09-solaris.md](day-09-solaris.md) | Proposal emailed: video #6 Bubble Wrap (1957, US 3,142,599), hook "Bubble Wrap was rubbish at its first two jobs."; tests: subject in the first frame, a chain of failures; wallpaper and greenhouse story read on a Smithsonian reprint, never say "sold"; drawing check before any voice (own ink sheet of bubbles as the exception); asks Abhinav to check #5 in YouTube Studio (1 view) |
