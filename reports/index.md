@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 11 | 2026-12-22 | Kraetos | – | [engagement/day-11.md](engagement/day-11.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #6 Reel already in place; no production due |
 | 11 | 2026-12-22 | Standup | – | [standups/day-11-standup.md](standups/day-11-standup.md) | Daily standup: #6 (Bubble Wrap) live since 21 Dec; Eve reports on #6 at 17:13, Solaris proposes #7 at 19:07, Kraetos produces at 20:11 only with an APPROVE; #5 YouTube Studio check still unanswered |
 | 10 | 2026-12-21 | Kraetos | – | [engagement/day-10.md](engagement/day-10.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #6 Reel already in place; no production due |
 | 10 | 2026-12-21 | Kraetos | #6 | [day-10-kraetos.md](day-10-kraetos.md) | Video #6 "Bubble Wrap was rubbish at its first two jobs" (US 3,142,599) live on YouTube and Instagram; 39.0 s; the real patent drawings read as bubble wrap, exception not needed; tests: subject in the first frame, a chain of failures; Instagram AI label on; first Reel comment posted (18132599896912837); cover tool updated to v2; voice 3,456/10,000 |
