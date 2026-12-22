@@ -17,6 +17,8 @@ Rewrite the proposal to satisfy his reason and reply in the same thread with the
 
 Email the final review (subject `[CreaVisions] Review · Day 30 · 30-day results`, label `CreaVisions/Reviews`) (`reports/day-30-review.md`): totals, best and worst videos, trends, rules learned with evidence, best topics, brand recommendations, and continue / change / stop options for Abhinav to decide.
 
+Include an **Instagram monetisation status** section. On 22 Dec 2026 Instagram's Account Status showed one flag, "Established presence" (account too new, follower base too small; no published threshold), with content removals, recommendation eligibility and features all green. The API can't read this screen, so ask Abhinav in the email to check Settings → Account Status → Monetisation and reply with what it shows. Report the current followers and account age, say whether the flag is likely to clear, and recommend next steps. Never suggest buying followers, likes or views.
+
 ## Brand watch
 
 From day 5 onwards, include one short "brand and channel" note per report where it helps: channel name, business name, icon or banner, bio, playlists, pinned comments. Suggestions only. Abhinav decides.
