@@ -92,6 +92,7 @@ youtube_upload:
   title_suffix: " #shorts"
 
 content_scope:
+  seasonal: { theme: new_year, until: "2027-01-07", rule: "every topic needs a New Year angle (brand/brand-guide.md)" }
   launch_format: forgotten patents
   allowed: [forgotten patents, forgotten inventors, odd experiments, origins of everyday objects, failed products, historical life hacks, ideas ahead of their time]
   must_be: [true and checkable, surprising in 2 seconds, funny, a real takeaway]

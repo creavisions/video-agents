@@ -15,6 +15,12 @@ Patents are the launch format, not a cage. Any topic works if it fits all four:
 
 Good neighbours to patents: forgotten inventors, odd scientific experiments, the origin of everyday objects, failed products, historical "life hacks", ideas that were 100 years early. Eve proposes, Solaris filters, Abhinav approves.
 
+## Seasonal theme: New Year (Abhinav, 22 Dec 2026)
+
+From the next proposal until **Thursday 7 Jan 2027**, every topic has a New Year angle: celebrating, toasting, counting down, timekeeping, fresh starts or resolutions. It must still pass all four scope tests above (true, surprising, funny, a real takeaway) and have a checkable primary source. From 8 Jan, back to the normal pillar mix.
+
+Starting points for Eve to check (verify every claim and find the patent or record first): the champagne cork wire cage (muselet), early party noisemakers and blowouts, the Times Square ball drop (first in 1907), firework and rocket patents, alarm clocks and early time-keeping devices, calendars and diaries, early fitness and diet gadgets for resolutions.
+
 ## Voice
 
 - **Narrator:** "Oliver", British male, ElevenLabs voice id `cQM5BVS8WaKITkk3oMfP`, model `eleven_v4`, default voice settings, one take. Standard since 16 Dec 2026, after Abhinav preferred it in video #3.
