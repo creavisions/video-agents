@@ -207,7 +207,7 @@ def make_end_card(line):
     d.text(((W - d.textlength(wm, font=f1)) / 2, 120), wm, font=f1, fill=INK_RGB + (255,))
     d.rectangle([(W - 560) / 2, 330, (W + 560) / 2, 344], fill=RED_RGB + (255,))
     y = 390
-    for l in wrap(line.upper(), 22):
+    for l in wrap(line.upper(), 24):   # 24: "WOULD YOU HAVE SOLD IT?" stays on one line (v07)
         d.text(((W - d.textlength(l, font=f2)) / 2, y), l, font=f2, fill=RED_RGB + (255,))
         y += 86
     return np.array(card)
