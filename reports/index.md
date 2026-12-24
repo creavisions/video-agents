@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 13 | 2026-12-24 | Eve | #7 | [day-13-eve.md](day-13-eve.md) | #7 at ~32 h: Instagram reach back (146 views vs 12 for #6), YouTube 46; both tests missed: IG skip 49.6% (target ~30%), ~24% watched (target >35%); hook (name trivia) likely the gap vs #3; tests for #8: object-plus-absurd-fact first line, ~30 s with first turn by 5 s; top topic first American alarm clock that only rang at 4 a.m. (Hutchins 1787, resolutions angle, primary source still to read), backups 1924 confetti horn (US 1,491,809, read) and champagne muselet (dates disputed); New Year ball still no image; vidIQ 2 paid calls, 90 credits left; confidence low |
 | 13 | 2026-12-24 | Kraetos | – | [engagement/day-13.md](engagement/day-13.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #7 Reel already in place; no production due |
 | 13 | 2026-12-24 | Standup | – | [standups/day-13-standup.md](standups/day-13-standup.md) | Daily standup: #7 (Popsicle) live since 23 Dec; Eve reports on #7 at 17:13, Solaris proposes #8 (New Year angle) at 19:07, Kraetos produces at 20:11 only with an APPROVE; no proposal pending; #5 YouTube Studio check still unanswered |
 | 12 | 2026-12-23 | Kraetos | – | [engagement/day-12.md](engagement/day-12.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #7 Reel already in place; no production due |
