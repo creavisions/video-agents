@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 13 | 2026-12-24 | Standup | – | [standups/day-13-standup.md](standups/day-13-standup.md) | Daily standup: #7 (Popsicle) live since 23 Dec; Eve reports on #7 at 17:13, Solaris proposes #8 (New Year angle) at 19:07, Kraetos produces at 20:11 only with an APPROVE; no proposal pending; #5 YouTube Studio check still unanswered |
 | 12 | 2026-12-23 | Kraetos | – | [engagement/day-12.md](engagement/day-12.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #7 Reel already in place; no production due |
 | 12 | 2026-12-23 | Kraetos | #7 | [day-12-kraetos.md](day-12-kraetos.md) | Video #7 "The Popsicle was first called the Epsicle" (US 1,505,592) live on YouTube and Instagram; 36.0 s; patent and National Archives checked before the voice, Coney Island 8,000 a day dated 1923 so the line reads "had already sold"; tests: lolly back every ~10 s, a turn every 2–4 s from 9 s; Instagram AI label on; first Reel comment posted (17948560437095553); voice 4,048/10,000 |
 | 12 | 2026-12-23 | Standup | – | [standups/day-12-standup.md](standups/day-12-standup.md) | Daily standup: #7 (Popsicle) approved 22 Dec 22:29, Kraetos produces at 09:11 after checking the patent and Archives article; Eve and Solaris nothing due; New Year angle required from the #8 proposal; #5 YouTube Studio check still unanswered |
