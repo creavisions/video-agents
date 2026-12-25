@@ -7,7 +7,7 @@ Researched 25 Dec 2026 from Meta's and YouTube's help pages (sources at the end)
 | Requirement | Status | Note |
 | --- | --- | --- |
 | At least 1,000 followers (Creator Marketplace) | ✗ | Work in progress. Grows with consistent posting. **Not a blocker; don't report it as one.** |
-| Follow Partner and Content Monetisation Policies | ✗ | Shown as "Established presence" under Account Status: the account is new and the follower base small. Not a content strike. |
+| Follow Partner and Content Monetisation Policies | ✗ | Checked 25 Dec: Partner Monetisation Policies 2 (both "Established presence"), Content Monetisation Policies 0, Community Standards 0. Account age and follower base only, not a content strike. Clears as the account grows; nothing to appeal. |
 | Eligible country | ✓ | |
 | Original content | ✓ | Keep it that way (see below). |
 | Professional (creator) account | ✓ | |
