@@ -16,7 +16,7 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 6. **Fit to 35–45 s**: `atempo` up to 1.15× if needed.
 7. **Word timings**: use ElevenLabs' word timestamps when the generation gives them, otherwise `scripts/align_captions.py` (it writes `<phrases>-words.json`).
 8. **Build** with `scripts/render_short.py spec.json out.mp4` (Archive Pop v2): write `log/videos/vNN/spec.json` with the narration, word timings, hook and its marker word, stamp, end line, and the shot list (image, start, motion, callouts). Never use yellow boxes or `build_video.sh`'s old look. Then make the cover with `scripts/make_cover.py`.
-9. **Check**: stills at 0.5 s, 1.2 s, 3 s, middle and end. Hook readable over the drawing, marker under the right word, captions above the bottom 20 %, every drawing whole and not cut off, no two kinds of text sharing a look, 35–45 s.
+9. **Check** (also against the checklist in `docs/policies/monetisation-policies.md`: every shot moves, no engagement-bait wording in captions, comment or description): stills at 0.5 s, 1.2 s, 3 s, middle and end. Hook readable over the drawing, marker under the right word, captions above the bottom 20 %, every drawing whole and not cut off, no two kinds of text sharing a look, 35–45 s.
 10. **Host**: copy the MP4 and cover to `creavisions/assets/video-agents/` as `vNN-<slug>.mp4` / `.jpg`, commit and push. Use the raw.githubusercontent URL.
 11. **Post** via Windsor.ai:
     - YouTube `upload_video` (account 185903): public, title = hook + ` #shorts`, description per brand guide, category 27, `made_for_kids` false.

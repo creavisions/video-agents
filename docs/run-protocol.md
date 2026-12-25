@@ -3,7 +3,7 @@
 ## 1. Set up
 
 1. Attach and clone the repos: `creavisions/video-agents` (push) and `creavisions/assets` (push), shallow clones into `/home/claude/`.
-2. Read, in order: `README.md`, `CLAUDE.md`, `docs/playbook.md`, `brand/brand-guide.md`, `config/project.yaml`, `team/team.md`, `docs/decisions.md` (Abhinav's standing decisions: closed questions are never raised again), then your own prompt in `agents/`.
+2. Read, in order: `README.md`, `CLAUDE.md`, `docs/playbook.md`, `brand/brand-guide.md`, `config/project.yaml`, `team/team.md`, `docs/decisions.md` (Abhinav's standing decisions: closed questions are never raised again), `docs/policies/monetisation-policies.md` (platform rules and the per-video checklist), then your own prompt in `agents/`.
 3. Read `reports/index.md` (progress table) and the newest files in `reports/` and `log/`.
 
 ## 2. Work out the day
