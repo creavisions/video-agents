@@ -33,7 +33,7 @@ def main():
     f = f * (1 - red[..., None]) + r.RED * red[..., None]
     f = f * (1 - full[..., None]) + r.INK * full[..., None]
 
-    lines = textwrap.wrap(a.title.upper(), 12)
+    lines = [l.replace("\u00a0", " ") for l in textwrap.wrap(a.title.upper().replace("4 A.M.", "4\u00a0A.M."), 12)]   # keep "4 A.M." on one line
     if len(lines) > 2:
         raise SystemExit("title too long: 2 lines of about 12 characters at most")
     hl = (a.highlight or a.title.split()[-1]).upper().strip(".,!?")
@@ -45,12 +45,11 @@ def main():
     x = (r.W - im.width) / 2
     d = r.ImageDraw.Draw(im)
     for (lx, ly, fn), l in zip(pos, lines):
-        ws = l.split()
-        for i, w in enumerate(ws):
-            if w.strip(".,!?") == hl:
-                x0 = x + lx + d.textlength(" ".join(ws[:i]) + (" " if i else ""), font=fn)
-                y = int(190 + ly + size * 1.24)
-                cv2.rectangle(f, (int(x0 - 4), y), (int(x0 + d.textlength(w, font=fn) + 4), y + 20), r.RED.tolist(), -1)
+        k = l.find(hl)                                   # the highlight may be one word or several ("4 A.M")
+        if k >= 0 and (k == 0 or l[k - 1] == " "):
+            x0 = x + lx + d.textlength(l[:k], font=fn)
+            y = int(190 + ly + size * 1.24)
+            cv2.rectangle(f, (int(x0 - 4), y), (int(x0 + d.textlength(hl, font=fn) + 4), y + 20), r.RED.tolist(), -1)
     r.blit(f, np.array(im), x, 190)
     st = r.make_stamp(a.stamp)
     r.blit(f, st, (r.W - st.shape[1]) / 2, 1640)

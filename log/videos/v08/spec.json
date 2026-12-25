@@ -1,0 +1,153 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "Only rings at 4 a.m.",
+ "hook_mark": "4 a.m.",
+ "stamp": "CONCORD, N.H. · 1787",
+ "end_line": "What time would yours be stuck on?",
+ "shots": [
+  {
+   "image": "clock.png",
+   "start": 0.0,
+   "motion": "draw"
+  },
+  {
+   "image": "portrait.png",
+   "start": 3.4,
+   "motion": "pop"
+  },
+  {
+   "image": "clock.png",
+   "start": 7.5,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.5,
+     "y": 0.47,
+     "from": [
+      1.15,
+      0.75
+     ],
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "image": "page168.png",
+   "start": 10.2,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.9,
+     "y": 0.63,
+     "from": [
+      1.05,
+      0.95
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "dial.png",
+   "start": 11.9,
+   "motion": "pop"
+  },
+  {
+   "image": "dial.png",
+   "start": 13.44,
+   "motion": "swing",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.68,
+     "y": 0.81,
+     "from": [
+      1.0,
+      1.08
+     ],
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "image": "dial.png",
+   "start": 14.4,
+   "motion": "swing",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.5,
+     "y": 0.86,
+     "from": [
+      0.12,
+      1.1
+     ],
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "image": "dial.png",
+   "start": 15.72,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.764,
+     "y": 0.652,
+     "r": 0.1,
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "image": "clock.png",
+   "start": 16.4,
+   "motion": "swing",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.5,
+     "y": 0.11,
+     "r": 0.11,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "titlepage.png",
+   "start": 18.5,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.86,
+     "y": 0.6,
+     "from": [
+      1.08,
+      0.82
+     ],
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "crowd.png",
+   "start": 19.8,
+   "motion": "pop"
+  },
+  {
+   "image": "twinbell.png",
+   "start": 22.06,
+   "motion": "slide"
+  },
+  {
+   "image": "clock.png",
+   "start": 25.2,
+   "motion": "drift"
+  }
+ ]
+}

@@ -164,11 +164,13 @@ def make_hook(text, mark):
         d = ImageDraw.Draw(im)
         for (x, y, f), l in zip(pos, lines):
             words = l.split()
-            for i, w_ in enumerate(words):
-                if w_.strip(".,!?").upper() == mark.upper():
+            n_ = len(mark.split())                       # a mark may span several words, e.g. "4 A.M."
+            for i in range(len(words) - n_ + 1):
+                w_ = " ".join(words[i:i + n_])
+                if w_.strip(".,!?").upper() == mark.strip(".,!?").upper():
                     pre = " ".join(words[:i]) + (" " if i else "")
                     x0 = x + d.textlength(pre, font=f)
-                    mark_box = (x0 - 4, y + 128 + 26, x0 + d.textlength(w_, font=f) + 4, y + 128 + 40)
+                    mark_box = (x0 - 4, y + 128 + 26, x0 + d.textlength(w_.rstrip(".,!?"), font=f) + 4, y + 128 + 40)
     a = np.array(im)
     halo = cv2.dilate(a[..., 3], np.ones((25, 25), np.uint8))
     halo = cv2.GaussianBlur(halo, (0, 0), 9).astype(np.float32)
