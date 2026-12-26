@@ -104,3 +104,68 @@ Saluting hat (#1), Lincoln's boat lift (#2), Santa Claus detector (#3), Mark Twa
 
 ## Reserve
 Britain's first speeding ticket (1896, 8 mph) · Sinclair C5 (1985) · Fred Baur buried in a Pringles can · King Gillette's razor (an idea from a bottle-cap salesman).
+
+---
+
+# Beyond inventions: what's hot right now (researched 26 Dec 2026)
+
+**Proposal, not yet approved.** `config/project.yaml` → `content_scope.allowed` still limits us to inventions and origins. Until Abhinav widens it, use these ideas only when they tie back to an object or invention.
+
+## Signals (vidIQ, English YouTube)
+
+**Rising searches this week:**
+- "what if … animated": ~1.26M a month, +201 %
+- "what if you … for 10 years": ~650k, +262 %
+- "how it works 3D/animation": ~770k, +215 %
+- "how animation works": ~1.25M, +130 %
+- "3D explained": ~760k, +126 %
+
+**Fastest Shorts since 12 Dec** (views per hour, many from channels with under 500 subscribers):
+- How tower cranes climb and come down: 9.4k/h, 275k views, channel with 328 subscribers
+- Why blue eyes exist: 10.5k/h, 959k views, channel with 472 subscribers
+- Psychology facts: 961k views
+- Chewing gum under a microscope: 8 % engagement
+- American candy and Christmas food history: several videos at 1–2k/h
+- Why they stopped digging the deepest hole on Earth
+- "Connecting X to Y" chains
+
+**Year-end lists:** YouTube's top trending topics in the US were GTA VI and The Backrooms; Mystery leads entertainment views this month. Both are mostly game or film IP: skip.
+
+## Fit for CreaVisions
+
+| Trend | Fit | Why |
+| --- | --- | --- |
+| How it works, animated | ★★★ | Patent drawings already show mechanisms; Archive Pop v2 can animate them. |
+| What if… (history and science) | ★★★ | Natural "what if this invention had won/lost" angle. |
+| Everyday science: why things are the way they are | ★★ | Quick, surprising, checkable. |
+| Food and nostalgia history | ★★ | Origins of everyday things, our pillar already. |
+| Mysteries (real, solved or documented) | ★★ | Strong retention; stay with documented facts. |
+| "Connecting X to Y" chains | ★ | Fun, but celebrity chains carry IP and accuracy risk. |
+| Psychology / "dark psychology" facts | ✗ | Often unsourced; misinformation and sensitive-topic risk (`docs/policies/monetisation-policies.md`). |
+| Body and health facts | ✗ for now | Health topics with an AI voice are restricted on YouTube. |
+| Games, films, celebrities, news, politics | ✗ | Copyright, IP and restricted categories. |
+
+## 20 topic ideas beyond pure inventions
+
+| # | Topic | Format |
+| --- | --- | --- |
+| 51 | How a tower crane builds itself taller | how it works |
+| 52 | How a pin-tumbler lock and key works (Linus Yale Jr., 1861 patent) | how it works |
+| 53 | How a toilet flushes: the siphon | how it works |
+| 54 | How a zip works (Gideon Sundback, 1917) | how it works |
+| 55 | How a lighthouse lens throws light 20 miles (Fresnel, 1822) | how it works |
+| 56 | How a fridge makes cold without making cold | how it works |
+| 57 | How a mechanical watch keeps time: the escapement | how it works |
+| 58 | What if the Romans had used Hero's steam engine? | what if |
+| 59 | What if Bell had lost the telephone patent race (Elisha Gray, same day, 1876)? | what if |
+| 60 | What if the Earth stopped spinning? | what if (science) |
+| 61 | What if you saved 1p a day for 10 years… in 1926? | what if, 10 years |
+| 62 | Why ice is slippery (scientists only agreed recently) | everyday science |
+| 63 | Why onions make you cry | everyday science |
+| 64 | Why the sky is blue but sunsets are red | everyday science |
+| 65 | Everyday things under a microscope (salt, sugar, paper) | science up close |
+| 66 | Why candy canes are bent (*legend* vs record) | food history |
+| 67 | What a Victorian Christmas dinner cost | nostalgia / history |
+| 68 | The Kola Superdeep Borehole: why they stopped at 12 km | real mystery |
+| 69 | The Voynich manuscript: a book nobody can read | real mystery |
+| 70 | From a moon landing to your kitchen: things NASA did and didn't invent | myth-busting chain |
