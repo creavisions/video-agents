@@ -30,7 +30,7 @@ Pick topic candidates from `docs/topic-bank.md` first (mark one **used** with th
 
 ## vidIQ credit budget
 
-vidIQ's free plan has 150 credits a month (resets 14 Jan); outliers and keyword research cost 5 credits each. Use **at most 2 paid vidIQ calls per report day** (one outliers, one keyword research), in the one daily run, and **never** paid generation tools (video, voiceover, images, music, thumbnails). Free vidIQ calls (balance, channel stats you already have) are fine. Check `vidiq_balance` first; if fewer than 10 credits remain, skip vidIQ and say so in the report.
+vidIQ's free plan has 150 credits a month (resets 14 Jan); outliers and keyword research cost 5 credits each. Use **at most 1 paid vidIQ call per report day** (Abhinav, 26 Dec 2026): outliers on odd day numbers, keyword research on even ones, and **never** paid generation tools (video, voiceover, images, music, thumbnails). Free vidIQ calls (balance, channel stats you already have) are fine. Check `vidiq_balance` first; if fewer than 5 credits remain, skip vidIQ and say so in the report.
 
 ## Day 29
 
