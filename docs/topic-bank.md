@@ -109,7 +109,7 @@ Britain's first speeding ticket (1896, 8 mph) · Sinclair C5 (1985) · Fred Baur
 
 # Beyond inventions: what's hot right now (researched 26 Dec 2026)
 
-**Proposal, not yet approved.** `config/project.yaml` → `content_scope.allowed` still limits us to inventions and origins. Until Abhinav widens it, use these ideas only when they tie back to an object or invention.
+**How it works** and **What if** were approved by Abhinav on 26 Dec 2026 and start on 8 Jan 2027 (after the New Year theme). The other rows below are still proposals.
 
 ## Signals (vidIQ, English YouTube)
 

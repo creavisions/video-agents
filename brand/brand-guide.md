@@ -13,6 +13,10 @@ Patents are the launch format, not a cage. Any topic works if it fits all four:
 3. **A smile**: a funny detail, an absurd consequence or a wry line
 4. **A takeaway**: the viewer leaves knowing one real thing
 
+**New pillars (Abhinav, 26 Dec 2026, start 8 Jan 2027):**
+- **How it works**: the mechanism inside an object, shown by animating its patent or technical drawing step by step (a lock, a zip, a tower crane, a toilet siphon). Hook is the surprising part of the mechanism.
+- **What if**: a real fork in history or a physics question, answered with sources (what if Bell had lost the telephone patent race; what if the Romans had used Hero's steam engine). Facts first; the speculation is labelled as speculation and kept to what experts actually say.
+
 Good neighbours to patents: forgotten inventors, odd scientific experiments, the origin of everyday objects, failed products, historical "life hacks", ideas that were 100 years early. Eve proposes, Solaris filters, Abhinav approves.
 
 ## Seasonal theme: New Year (Abhinav, 22 Dec 2026)

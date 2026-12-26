@@ -94,7 +94,14 @@ youtube_upload:
 content_scope:
   seasonal: { theme: new_year, until: "2027-01-07", rule: "every topic needs a New Year angle (brand/brand-guide.md)" }
   launch_format: forgotten patents
-  allowed: [forgotten patents, forgotten inventors, odd experiments, origins of everyday objects, failed products, historical life hacks, ideas ahead of their time]
+  allowed: [forgotten patents, forgotten inventors, odd experiments, origins of everyday objects, failed products, historical life hacks, ideas ahead of their time, how it works, what if]   # how it works + what if added 26 Dec (Abhinav), from 8 Jan 2027
+  hashtags:                        # 3-5 per post: 1 broad + 2-3 category + #shorts on YouTube; see docs/hashtags.md
+    always_youtube: ["#shorts"]
+    broad: ["#history", "#facts", "#didyouknow"]
+    patents_inventions: ["#inventions", "#weirdinventions", "#patents", "#historyfacts"]
+    origins: ["#history", "#historyfacts", "#everydaythings"]
+    how_it_works: ["#howitworks", "#engineering", "#science", "#animation"]
+    what_if: ["#whatif", "#whatifanimation", "#science", "#history"]
   must_be: [true and checkable, surprising in 2 seconds, funny, a real takeaway]
 
 learning:

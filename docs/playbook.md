@@ -28,6 +28,8 @@ Patents first, but any true story that is surprising, funny and teaches somethin
 3. Famous people's forgotten inventions
 4. Origins of everyday objects
 5. Odd experiments and failed products
+6. How it works (from 8 Jan 2027)
+7. What if (from 8 Jan 2027)
 
 ## Metrics (in priority order)
 

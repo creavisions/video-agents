@@ -33,7 +33,7 @@ Follow `docs/engagement.md`: reply to new comments on YouTube and Instagram in t
 ## SEO and packaging (each new video)
 
 - **YouTube title:** the hook plus one searchable keyword from Eve's keyword list (e.g. "Lincoln's patent", "weird invention"), under 60 characters, ending in `#shorts`.
-- **Description:** first line restates the hook with the keyword; then the story in 2 sentences, the question, the source link, 3–5 hashtags (one broad, e.g. #history; two niche, e.g. #weirdinventions #patents).
+- **Description:** first line restates the hook with the keyword; then the story in 2 sentences, the question, the source link, 3–5 hashtags from `config/project.yaml` → `content_scope.hashtags` (YouTube: #shorts + one broad + two for the pillar; Instagram: the same without #shorts). See `docs/hashtags.md`.
 - **Tags:** 5–10 from Eve's keyword list.
 
 ## If something fails
