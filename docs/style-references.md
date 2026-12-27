@@ -2,7 +2,7 @@
 
 For Abhinav's screenshot library and for Solaris' style notes. **Study the craft, never copy content**: borrow pacing, camera moves, transitions, type and colour ideas, then apply them inside Archive Pop v2 (`brand/brand-guide.md`). Topic doesn't matter here: a cartoon or gaming channel can teach us motion.
 
-Data: vidIQ Shorts outliers, 26 Dec 2026 (views and breakout = views vs the channel's normal). "Made with" says what we can see: YouTube's AI label where vidIQ found it, the creator's own tags (e.g. #blender), or "check" when unknown. To check, open the video's description: AI-made videos carry YouTube's "Altered or synthetic content" note.
+Data: vidIQ Shorts outliers, 26 Dec 2026, and TikTok breakouts (section 6) (views and breakout = views vs the channel's normal). "Made with" says what we can see: YouTube's AI label where vidIQ found it, the creator's own tags (e.g. #blender), or "check" when unknown. To check, open the video's description: AI-made videos carry YouTube's "Altered or synthetic content" note.
 
 Link format: `https://www.youtube.com/channel/<id>`, videos `https://youtu.be/<id>`.
 
@@ -58,6 +58,32 @@ Link format: `https://www.youtube.com/channel/<id>`, videos `https://youtu.be/<i
 ## 5. Well-known hand-made explainer channels (not from today's data)
 
 Classic style references, from general knowledge; search them on YouTube: **TED-Ed** (illustrated stories), **OverSimplified** (comic history timing), **Jared Owen** and **Animagraffs** (3D cutaways of machines), **Lesics** (engineering animation), **Primer** (simulations with simple characters), **Steve Mould** and **Technology Connections** (how everyday things work), **Johnny Harris** and **Vox** (paper-collage maps and archive treatment), **Half as Interesting** (dry humour, fast pacing).
+
+## 6. TikTok (any topic; vidIQ breakout search, 26–27 Dec 2026)
+
+Breakout = views vs the account's median. Links open the video. The vidIQ analysis notes most of these as 3D animation with a voice that starts at 0 s; several look AI-voiced, but check each one.
+
+| Account | Followers | Style | Study | Example |
+| --- | --- | --- | --- | --- |
+| @trialandeureka | 52.6K | 3D cutaways, lo-fi music, calm voice | retro-tech "why did your grandparents…" hook, loops | [Remote = "the clicker"](https://www.tiktok.com/@trialandeureka/video/7697950086843747600) (2M) |
+| @mildly.elsewhere | 113K | 3D cross-sections, ambient sound | "If you dig a hole…" step-by-step build-up, loops | [Hole → well](https://www.tiktok.com/@mildly.elsewhere/video/7703409188470328590) (1.3M) |
+| @undertheoldhood | 25.7K | 3D close-ups of old car tech | one odd detail as the hook | [Whitewall "haircut"](https://www.tiktok.com/@undertheoldhood/video/7720293106880482581) (1.3M) |
+| @themadcarguylovesallcars | 29.8K | 3D history of one object | "The first car tyres were pale, not black" | [Tyres](https://www.tiktok.com/@themadcarguylovesallcars/video/7696161206784003348) (60×) |
+| @futureengineers6879 | 19.2K | 3D aerial story | design "why" question | [Highways that curve for no reason](https://www.tiktok.com/@futureengineers6879/video/7710884991256841494) (51×) |
+| @girlsathleteclub | 7.3K | puppet + 3D overlay, mixed media | origin story in one line ("born at Boeing") | [Zip tie](https://www.tiktok.com/@girlsathleteclub/video/7716728488421641494) (33×) |
+| @arora_3d | 9.7K | 3D simulation, fast voice, no music | survival "how it works" | [Submarine escape](https://www.tiktok.com/@arora_3d/video/7704381353604697374) (29×) |
+| @dailywhydose | 27.9K | 3D scenario | absurd-but-true hook | [Hiding in a wine barrel](https://www.tiktok.com/@dailywhydose/video/7718459648608587021) (2.4M) |
+| @so.thats.how | 53K | 3D, "HOW IT ACTUALLY WORKS" title card | consistent series branding | [Metal detector](https://www.tiktok.com/@so.thats.how/video/7716306692572515605) |
+| @ifitcouldspeako | 2.1K | stylised 3D animal | second-person shock hook ("turned your pool into slime") | [Hagfish](https://www.tiktok.com/@ifitcouldspeako/video/7701034006384495905) (114×) |
+| @chopsticks.funny | 16.1K | cartoony 3D characters | a story with a character instead of narration only | [Self-healing water tank](https://www.tiktok.com/@chopsticks.funny/video/7712440944427044109) |
+| @relaxwithkountry | 14.8K | 3D what-if story | "YOU JUST TOOK $10 BILLION" second-person hook | [Immortal snail](https://www.tiktok.com/@relaxwithkountry/video/7707412412340669718) (351×) |
+| @siobhofnbxu | 13.9K | 2D what-if, pulsing red text | long-form what-if on TikTok | [More power than a body can hold](https://www.tiktok.com/@siobhofnbxu/video/7722581298543398157) |
+| @amthomcode | 9.9K | 2D stick figure in wireframe | what-if physics | [Becoming 4D](https://www.tiktok.com/@amthomcode/video/7700309189268081942) (335×) |
+| @unforgettabletales_ | 117K | digital whiteboard, three-panel split screen, made "within a day" | cheap fast format | [Deepest cave](https://www.tiktok.com/@unforgettabletales_/video/7710870946558512398) |
+| @damileearch | 263K | creator + 3D model split screen | presenter style (not for us, but layout idea) | [Pyramid theory](https://www.tiktok.com/@damileearch/video/7698765795781905682) (1.7M) |
+| @user1382630984095 | 14.2K | 2D illustrated explainer | food/botany "why don't we…" | [Sunchokes](https://www.tiktok.com/@user1382630984095/video/7695068360656145678) (94×) |
+
+**Patterns across TikTok:** the voice starts at 0.0 s, the on-screen text states the surprise in one line, cutaways and cross-sections do the explaining, 50–90 s is common (longer than our 35–45 s), and "how it works" accounts loop the last frame into the first.
 
 ## What to capture in screenshots
 
