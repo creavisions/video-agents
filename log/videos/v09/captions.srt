@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:02,160
+This treadmill was built for prisoners.
+
+2
+00:00:02,688 --> 00:00:06,080
+In 1818, an English engineer, William Cubitt,
+
+3
+00:00:06,160 --> 00:00:08,320
+looked at a gaol full of idle prisoners
+
+4
+00:00:08,400 --> 00:00:10,720
+and gave them a giant wheel to climb.
+
+5
+00:00:10,840 --> 00:00:15,160
+Forty minutes on, twenty off, for hours a day, in silence.
+
+6
+00:00:15,440 --> 00:00:17,200
+Some wheels ground corn.
+
+7
+00:00:17,400 --> 00:00:18,800
+Others ground nothing at all,
+
+8
+00:00:18,880 --> 00:00:21,040
+which is known as grinding the wind.
+
+9
+00:00:21,200 --> 00:00:23,960
+Frankly, the most honest name a machine has ever had.
+
+10
+00:00:24,514 --> 00:00:26,480
+Britain scrapped it by 1902.
+
+11
+00:00:26,617 --> 00:00:29,200
+And every January, we pay a gym to do it.

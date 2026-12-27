@@ -1,0 +1,147 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "Built for prisoners",
+ "hook_mark": "prisoners",
+ "stamp": "TREAD-MILL · 1818",
+ "end_line": "Corn or wind?",
+ "shots": [
+  {
+   "image": "front.png",
+   "start": 0.0,
+   "motion": "draw"
+  },
+  {
+   "image": "mayhew.png",
+   "start": 2.7,
+   "motion": "pop"
+  },
+  {
+   "image": "cubittpage.png",
+   "start": 5.1,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.3,
+     "y": 0.47,
+     "from": [
+      0.15,
+      1.12
+     ],
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "titlepage.png",
+   "start": 6.5,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.74,
+     "y": 0.92,
+     "from": [
+      0.9,
+      1.55
+     ],
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "image": "wheel.png",
+   "start": 8.6,
+   "motion": "swing"
+  },
+  {
+   "image": "fortymin.png",
+   "start": 10.84,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.63,
+     "y": 0.75,
+     "r": 0.13,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "talking.png",
+   "start": 14.1,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.78,
+     "y": 0.56,
+     "r": 0.13,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "millstones.png",
+   "start": 15.44,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.5,
+     "y": 0.62,
+     "r": 0.34,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "image": "front.png",
+   "start": 17.4,
+   "motion": "drift",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.66,
+     "y": 0.15,
+     "r": 0.12,
+     "at": 0.7
+    }
+   ]
+  },
+  {
+   "image": "airnote.png",
+   "start": 19.5,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.38,
+     "y": 0.42,
+     "from": [
+      0.62,
+      1.35
+     ],
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "wheel.png",
+   "start": 21.2,
+   "motion": "drift"
+  },
+  {
+   "image": "mayhew.png",
+   "start": 24.5,
+   "motion": "slide"
+  },
+  {
+   "image": "front.png",
+   "start": 26.6,
+   "motion": "drift"
+  }
+ ]
+}
