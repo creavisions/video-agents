@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 17 | 2026-12-28 | Kraetos | – | [engagement/day-17.md](engagement/day-17.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #9 Reel already in place (17970756666226404); no production due (#9 already posted, no newer proposal) |
 | 17 | 2026-12-28 | Standup | – | [standups/day-17-standup.md](standups/day-17-standup.md) | Daily standup: #9 (prison treadmill) live since 27 Dec 11:50 after APPROVE at 11:37; Eve reports on #9 at 17:13, Solaris proposes #10 at 19:07, Kraetos produces at 20:11 only with an APPROVE; nothing waiting on Abhinav; voice 5,049/10,000 |
 | 16 | 2026-12-27 | Kraetos | – | [engagement/day-16.md](engagement/day-16.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #9 Reel already in place (17970756666226404); no production due (#9 posted today) |
 | 16 | 2026-12-27 | Kraetos | #9 | [day-16-kraetos.md](day-16-kraetos.md) | Video #9 live: "This treadmill was built for prisoners" (Cubitt 1818), YouTube rZXRHYthVdM, Instagram DhcwHJvhAOL (AI label on), first Reel comment posted; 30.5 s, voice 5,049/10,000; 1823 primary source read (archive.org b22390637), work/rest changed to the book's forty on, twenty off; tests: repeat #8 pattern, end on punchline with no spoken question |
