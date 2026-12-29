@@ -11,6 +11,7 @@ The spec (paths relative to the spec file):
   "hook": "A hat that says hello",       # title card for the first 2.6 s
   "hook_mark": "hello",                  # word that gets the red marker underline (optional)
   "stamp": "US PATENT 556,248 · 1896",   # red rubber stamp, top
+  "stamps": [{"text": "445 DAYS", "t": 0.25}, {"text": "355 DAYS", "t": 2.6}],   # or: a counter that re-thumps (v10)
   "end_line": "Would you wear one?",     # line under the CREAVISIONS wordmark on the end card
   "shots": [
     {"image": "hat.png", "start": 0.0, "motion": "draw",
@@ -288,7 +289,14 @@ def main():
     layers = {s["image"]: ink_layer(rel(s["image"])) for s in shots}
     bg = paper_background()
     hook, mark_box = make_hook(spec.get("hook", ""), spec.get("hook_mark")) if spec.get("hook") else (None, None)
-    stamp = make_stamp(spec["stamp"]) if spec.get("stamp") else None
+    # stamps: one fixed stamp ("stamp", thumps in at 0.25 s) or a timed counter ("stamps": [{"text", "t"}],
+    # each one re-thumps in place of the last at its own time; v10)
+    if spec.get("stamps"):
+        stamps = [(max(float(x["t"]), 0.25), make_stamp(x["text"])) for x in sorted(spec["stamps"], key=lambda x: x["t"])]
+    elif spec.get("stamp"):
+        stamps = [(0.25, make_stamp(spec["stamp"]))]
+    else:
+        stamps = []
     end = make_end_card(spec.get("end_line", ""))
     ass = os.path.join(base, "_captions.ass")
     write_ass(words, ass, dur - END_CARD)
@@ -345,12 +353,13 @@ def main():
                                  (int(px + 44 * math.cos(ang + da)), int(py + 44 * math.sin(ang + da))), 1.0, 10, cv2.LINE_AA)
             frame = frame * (1 - ov[..., None]) + RED * ov[..., None]
 
-        # stamp (thumps in at 0.25 s), hidden on the end card
-        if stamp is not None and t < end_start:
-            st = t - 0.25
-            if st > 0:
-                k = ease_out(st / 0.18)
-                blit(frame, stamp, (W - stamp.shape[1]) / 2, 120, opacity=k, scale=1.25 - 0.25 * k)
+        # stamp (thumps in at 0.25 s, or at each counter time), hidden on the end card
+        cur = [x for x in stamps if x[0] <= t]
+        if cur and t < end_start:
+            t0, stamp = cur[-1]
+            k = ease_out((t - t0) / 0.18)
+            first = len(cur) == 1
+            blit(frame, stamp, (W - stamp.shape[1]) / 2, 120, opacity=k if first else 1.0, scale=1.25 - 0.25 * k)
 
         # hook title card with red marker stroke
         if hook is not None and t < HOOK_END:

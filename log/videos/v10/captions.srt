@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,640
+This calendar had a year with 445 days.
+
+2
+00:00:03,968 --> 00:00:08,560
+By 46 BC, Rome's calendar had drifted months away from the seasons,
+
+3
+00:00:08,640 --> 00:00:11,600
+because the priests in charge added days unevenly.
+
+4
+00:00:11,680 --> 00:00:14,160
+So Julius Caesar fixed it in one go:
+
+5
+00:00:14,240 --> 00:00:16,160
+twenty-three extra days in February,
+
+6
+00:00:16,240 --> 00:00:19,280
+then sixty-seven more between November and December.
+
+7
+00:00:19,493 --> 00:00:21,840
+When someone said a star would rise the next day,
+
+8
+00:00:21,920 --> 00:00:24,340
+Cicero quipped, "Yes, by decree."
+
+9
+00:00:25,109 --> 00:00:29,120
+The new calendar began on the first of January, 45 BC.
+
+10
+00:00:29,240 --> 00:00:32,320
+With one papal tweak, it's the one you'll hang up this week.

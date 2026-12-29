@@ -1,0 +1,168 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "A 445-day year",
+ "hook_mark": "445-day",
+ "stamps": [
+  {
+   "text": "445 DAYS",
+   "t": 0.25
+  },
+  {
+   "text": "355 DAYS",
+   "t": 4.0
+  },
+  {
+   "text": "378 DAYS",
+   "t": 14.25
+  },
+  {
+   "text": "445 DAYS",
+   "t": 18.7
+  },
+  {
+   "text": "365 DAYS",
+   "t": 26.6
+  }
+ ],
+ "end_line": "80 extra days?",
+ "shots": [
+  {
+   "image": "fasti.png",
+   "start": 0.0,
+   "motion": "draw"
+  },
+  {
+   "image": "seasons.png",
+   "start": 3.95,
+   "motion": "pop"
+  },
+  {
+   "image": "fasti.png",
+   "start": 8.85,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.955,
+     "y": 0.11,
+     "from": [
+      0.8,
+      0.62
+     ],
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "image": "censorinus.png",
+   "start": 11.65,
+   "motion": "slide",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.2,
+     "y": 0.16,
+     "from": [
+      0.32,
+      1.25
+     ],
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "censorinus.png",
+   "start": 14.2,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.335,
+     "y": 0.72,
+     "from": [
+      0.47,
+      1.35
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "fasti.png",
+   "start": 16.2,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.835,
+     "y": 0.1,
+     "from": [
+      0.7,
+      0.62
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "censorinus.png",
+   "start": 18.4,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.505,
+     "y": 0.8,
+     "r": 0.075,
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "image": "lyra.png",
+   "start": 20.3,
+   "motion": "swing",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.475,
+     "y": 0.15,
+     "r": 0.07,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "image": "fasti.png",
+   "start": 25.1,
+   "motion": "drift",
+   "callouts": [
+    {
+     "type": "circle",
+     "x": 0.08,
+     "y": 0.07,
+     "r": 0.045,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "image": "wallcal.png",
+   "start": 29.2,
+   "motion": "pop",
+   "callouts": [
+    {
+     "type": "arrow",
+     "x": 0.6,
+     "y": 0.47,
+     "from": [
+      0.98,
+      0.98
+     ],
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}
