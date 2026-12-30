@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 19 | 2026-12-30 | Standup | – | [standups/day-19-standup.md](standups/day-19-standup.md) | Daily standup: #10 (445-day year of 46 BC) live since 29 Dec 09:28; Eve reports on #10 at 17:13, Solaris proposes #11 at 19:07, Kraetos produces at 20:11 only with an APPROVE; nothing waiting on Abhinav; voice 5,622/10,000 |
 | 18 | 2026-12-29 | Kraetos | – | [engagement/day-18.md](engagement/day-18.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #10 Reel already in place (17949301974389055); no production due (#10 posted today) |
 | 18 | 2026-12-29 | Kraetos | #10 | [day-18-kraetos.md](day-18-kraetos.md) | Video #10 "This calendar had a year with 445 days" (46 BC, Censorinus 20.8) live on YouTube and Instagram at 09:28; 33.6 s; tests: #8 pattern at the normal slot and the running day counter in the stamp (built: timed stamps in render_short.py); Fasti photo CC BY-SA 4.0, credited; first Reel comment posted; voice 5,622/10,000 |
 | 18 | 2026-12-29 | Standup | – | [standups/day-18-standup.md](standups/day-18-standup.md) | Daily standup: #10 (445-day year of 46 BC) approved 28 Dec 19:41, held for the morning slot; Kraetos produces and posts at 09:11 (~09:20); Eve and Solaris nothing due today (Eve reports on #10 on day 19); nothing waiting on Abhinav; voice 5,049/10,000 before #10 |
