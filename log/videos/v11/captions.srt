@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,434
+This letter asked Paris to fire cannons at sunrise.
+
+2
+00:00:03,743 --> 00:00:07,321
+In 1784, a noise woke Benjamin Franklin at six,
+
+3
+00:00:07,358 --> 00:00:09,434
+and his room was already full of light.
+
+4
+00:00:09,783 --> 00:00:13,736
+His great discovery: the sun gives light as soon as it rises.
+
+5
+00:00:13,849 --> 00:00:18,264
+So, in the Journal de Paris, he proposed a tax on every window with shutters,
+
+6
+00:00:18,340 --> 00:00:20,453
+one pound of candles per family a week,
+
+7
+00:00:20,604 --> 00:00:24,528
+and church bells, then cannons, in every street at dawn.
+
+8
+00:00:24,604 --> 00:00:29,132
+By his sums, Paris would save 64 million pounds of candles in half a year.
+
+9
+00:00:29,660 --> 00:00:30,868
+It was a joke.
+
+10
+00:00:30,943 --> 00:00:34,264
+Daylight saving wasn't proposed for another 111 years.

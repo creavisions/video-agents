@@ -1,0 +1,33 @@
+{
+ "narration": "narration.wav",
+ "words": "words.json",
+ "hook": "Cannons at sunrise",
+ "hook_mark": "Cannons",
+ "stamps": [
+  {"text": "PARIS 1784", "t": 0.25},
+  {"text": "1 LOUIS", "t": 16.15},
+  {"text": "1 LB A WEEK", "t": 18.4},
+  {"text": "64,050,000 LB", "t": 26.26},
+  {"text": "1895", "t": 30.94}
+ ],
+ "end_line": "Cannons or snooze?",
+ "final_card": 8,
+ "hold_last": 2.3,
+ "shots": [
+  {"image": "rooftop.png", "start": 0.0, "motion": "draw"},
+  {"image": "franklin.png", "start": 3.74, "motion": "pop"},
+  {"image": "window_open.png", "start": 7.36, "motion": "pop",
+   "callouts": [{"type": "circle", "x": 0.67, "y": 0.23, "r": 0.13, "at": 1.5}]},
+  {"image": "sun.png", "start": 9.78, "motion": "swing"},
+  {"image": "rooftop.png", "start": 13.85, "motion": "slide"},
+  {"image": "window_shut.png", "start": 16.04, "motion": "slide",
+   "callouts": [{"type": "arrow", "x": 0.3, "y": 0.42, "from": [0.02, 1.05], "at": 0.6}]},
+  {"image": "candle.png", "start": 18.34, "motion": "pop"},
+  {"image": "bell.png", "start": 20.6, "motion": "swing"},
+  {"image": "bang.png", "start": 22.08, "motion": "pop"},
+  {"image": "candle.png", "start": 24.6, "motion": "drift",
+   "callouts": [{"type": "circle", "x": 0.5, "y": 0.5, "r": 0.3, "at": 1.7}]},
+  {"image": "franklin.png", "start": 29.66, "motion": "slide"},
+  {"image": "clock.png", "start": 30.94, "motion": "pop"}
+ ]
+}

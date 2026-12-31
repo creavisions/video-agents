@@ -13,6 +13,7 @@ The spec (paths relative to the spec file):
   "stamp": "US PATENT 556,248 · 1896",   # red rubber stamp, top
   "stamps": [{"text": "445 DAYS", "t": 0.25}, {"text": "355 DAYS", "t": 2.6}],   # or: a counter that re-thumps (v10)
   "end_line": "Would you wear one?",     # line under the CREAVISIONS wordmark on the end card
+  "final_card": 8, "hold_last": 2.3,     # optional (v11): last 8 words as one caption card, held 2.3 s after the last word
   "shots": [
     {"image": "hat.png", "start": 0.0, "motion": "draw",
      "callouts": [{"type": "circle", "x": 0.52, "y": 0.30, "r": 0.14, "at": 0.8}]},
@@ -238,16 +239,21 @@ def ass_time(t):
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02}:{t % 60:05.2f}"
 
 
-def write_ass(words, path, end_t):
-    """2-4 words per card, broken at punctuation; the word being spoken turns highlighter yellow."""
+def write_ass(words, path, end_t, final_card=0, hold_last=0.4):
+    """2-4 words per card, broken at punctuation; the word being spoken turns highlighter yellow.
+    final_card=N makes the last N words one card (a takeaway line); hold_last = seconds the last card stays after
+    its last word (v11; default 0.4 as before)."""
     cards, cur = [], []
-    for i, w_ in enumerate(words):
+    body = len(words) - final_card if final_card else len(words)
+    for i, w_ in enumerate(words[:body]):
         cur.append(i)
         if w_[0][-1] in ".,?!:;" or len(cur) == 3:
             cards.append(cur)
             cur = []
     if cur:
         cards.append(cur)
+    if final_card:
+        cards.append(list(range(body, len(words))))
     head = (
         "[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n"
         "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
@@ -259,7 +265,7 @@ def write_ass(words, path, end_t):
     ev = []
     for n, c in enumerate(cards):
         c_start = words[c[0]][1]
-        c_end = words[cards[n + 1][0]][1] if n + 1 < len(cards) else min(words[c[-1]][2] + 0.4, end_t)
+        c_end = words[cards[n + 1][0]][1] if n + 1 < len(cards) else min(words[c[-1]][2] + hold_last, end_t)
         for j, wi in enumerate(c):
             s = c_start if j == 0 else words[wi][1]
             e = words[c[j + 1]][1] if j + 1 < len(c) else c_end
@@ -299,7 +305,7 @@ def main():
         stamps = []
     end = make_end_card(spec.get("end_line", ""))
     ass = os.path.join(base, "_captions.ass")
-    write_ass(words, ass, dur - END_CARD)
+    write_ass(words, ass, dur - END_CARD, spec.get("final_card", 0), spec.get("hold_last", 0.4))
 
     enc = subprocess.Popen([
         "ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
