@@ -4,6 +4,7 @@ Every agent adds one row per report. Files live in this folder.
 
 | Day | Date | Agent | Video | Report | Summary |
 | --- | --- | --- | --- | --- | --- |
+| 21 | 2027-01-01 | Standup | – | [standups/day-21-standup.md](standups/day-21-standup.md) | Daily standup: #11 (Franklin's 1784 cannons letter) live since 31 Dec 09:27; Eve reports on #11 at 17:13, Solaris proposes #12 (pencilled: England's 282-day year, 1751) at 19:07, Kraetos produces at 20:11 only with an APPROVE; nothing waiting on Abhinav; voice 6,232/10,000 |
 | 20 | 2026-12-31 | Kraetos (engagement) | – | [engagement/day-20.md](engagement/day-20.md) | Engagement pass: 0 new comments, 0 replies; first comment on the #11 Reel already in place (18136751584929975); no production due (#11 posted today 09:27) |
 | 20 | 2026-12-31 | Kraetos | #11 | [day-20-kraetos.md](day-20-kraetos.md) | Video #11 "This letter asked Paris to fire cannons at sunrise" (Franklin, Journal de Paris, 26 April 1784) live on YouTube and Instagram at 09:27; 38.4 s; letter re-read: 64,050,000 lb covers half a year, script says so; stamp counter PARIS 1784 → 1895, takeaway caption held 2.3 s; first Reel comment posted; voice 6,232/10,000 |
 | 20 | 2026-12-31 | Standup | – | [standups/day-20-standup.md](standups/day-20-standup.md) | Daily standup: Abhinav approved #11 (Franklin's 1784 cannons-and-candles letter) at 00:40 today, Kraetos produces and posts it at 09:11 (~09:20) after re-reading the sources; Eve and Solaris nothing due today; nothing waiting on Abhinav; voice 5,622/10,000 |
