@@ -15,7 +15,7 @@ Researched 26 Dec 2026 with vidIQ (Shorts outliers for weird inventions and orig
 - **Policy fit** (`docs/policies/monetisation-policies.md`): skip topics about deaths, war or injury as the main subject; flagged ⚠ below.
 
 ## Already made (don't repeat)
-Saluting hat (#1), Lincoln's boat lift (#2), Santa Claus detector (#3), Mark Twain's strap (#4), first Christmas card (#5), Bubble Wrap (#6), Popsicle (#7), Hutchins' 4 a.m. alarm clock (#8), Cubitt's prison treadmill (#9), the 445-day year of 46 BC (#10).
+Saluting hat (#1), Lincoln's boat lift (#2), Santa Claus detector (#3), Mark Twain's strap (#4), first Christmas card (#5), Bubble Wrap (#6), Popsicle (#7), Hutchins' 4 a.m. alarm clock (#8), Cubitt's prison treadmill (#9), the 445-day year of 46 BC (#10), Franklin's 1784 cannons letter (#11).
 
 ## A. New Year angle (use until 7 Jan 2027)
 
@@ -25,7 +25,7 @@ Saluting hat (#1), Lincoln's boat lift (#2), Santa Claus detector (#3), Mark Twa
 | 2 | Champagne wire cage (muselet), Adolphe Jacquesson, 1844 | "Before 1844, champagne corks fired themselves." | origins / patent |
 | 3 | **used (#9)** The first treadmill was a prison punishment (William Cubitt's treadwheel, 1818) | "Your New Year gym plan was invented as a punishment." | made for something else |
 | 4 | **used (#10)** Julius Caesar's 445-day "year of confusion", 46 BC, and why January is first | "One year in history lasted 445 days." | origins |
-| 5 | Benjamin Franklin's 1784 joke: wake Paris with cannons to save candles | "Franklin's plan to make Paris get up early: cannons." | ahead of its time |
+| 5 | **used (#11)** Benjamin Franklin's 1784 joke: wake Paris with cannons to save candles | "Franklin's plan to make Paris get up early: cannons." | ahead of its time |
 
 ## B. "Made for something else" (strongest format)
 
