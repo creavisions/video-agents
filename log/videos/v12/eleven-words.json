@@ -1,0 +1,518 @@
+[
+ {
+  "text": "This",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "text": "year",
+  "type": "word",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "text": "lasted",
+  "type": "word",
+  "start": 0.56,
+  "end": 0.96
+ },
+ {
+  "text": "two",
+  "type": "word",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "text": "hundred",
+  "type": "word",
+  "start": 1.28,
+  "end": 1.52
+ },
+ {
+  "text": "and",
+  "type": "word",
+  "start": 1.64,
+  "end": 1.76
+ },
+ {
+  "text": "eighty-two",
+  "type": "word",
+  "start": 1.84,
+  "end": 2.32
+ },
+ {
+  "text": "days.",
+  "type": "word",
+  "start": 2.4,
+  "end": 3.04
+ },
+ {
+  "text": "[curious]",
+  "type": "word",
+  "start": 3.2,
+  "end": 3.26
+ },
+ {
+  "text": "England",
+  "type": "word",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "text": "and",
+  "type": "word",
+  "start": 3.64,
+  "end": 3.68
+ },
+ {
+  "text": "Wales",
+  "type": "word",
+  "start": 3.84,
+  "end": 4.24
+ },
+ {
+  "text": "used",
+  "type": "word",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "text": "to",
+  "type": "word",
+  "start": 4.56,
+  "end": 4.64
+ },
+ {
+  "text": "start",
+  "type": "word",
+  "start": 4.76,
+  "end": 4.88
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 4.92,
+  "end": 4.96
+ },
+ {
+  "text": "new",
+  "type": "word",
+  "start": 5.04,
+  "end": 5.12
+ },
+ {
+  "text": "year",
+  "type": "word",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "text": "on",
+  "type": "word",
+  "start": 5.44,
+  "end": 5.52
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 5.56,
+  "end": 5.6
+ },
+ {
+  "text": "twenty-fifth",
+  "type": "word",
+  "start": 5.68,
+  "end": 6.24
+ },
+ {
+  "text": "of",
+  "type": "word",
+  "start": 6.32,
+  "end": 6.4
+ },
+ {
+  "text": "March.",
+  "type": "word",
+  "start": 6.48,
+  "end": 7.16
+ },
+ {
+  "text": "Then",
+  "type": "word",
+  "start": 7.36,
+  "end": 7.52
+ },
+ {
+  "text": "Parliament",
+  "type": "word",
+  "start": 7.6,
+  "end": 8.0
+ },
+ {
+  "text": "moved",
+  "type": "word",
+  "start": 8.08,
+  "end": 8.24
+ },
+ {
+  "text": "it",
+  "type": "word",
+  "start": 8.28,
+  "end": 8.32
+ },
+ {
+  "text": "to",
+  "type": "word",
+  "start": 8.4,
+  "end": 8.44
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 8.48,
+  "end": 8.56
+ },
+ {
+  "text": "first",
+  "type": "word",
+  "start": 8.64,
+  "end": 8.8
+ },
+ {
+  "text": "of",
+  "type": "word",
+  "start": 8.88,
+  "end": 8.96
+ },
+ {
+  "text": "January,",
+  "type": "word",
+  "start": 9.04,
+  "end": 9.68
+ },
+ {
+  "text": "so",
+  "type": "word",
+  "start": 9.76,
+  "end": 10.0
+ },
+ {
+  "text": "seventeen",
+  "type": "word",
+  "start": 10.08,
+  "end": 10.4
+ },
+ {
+  "text": "fifty-one",
+  "type": "word",
+  "start": 10.56,
+  "end": 11.12
+ },
+ {
+  "text": "ran",
+  "type": "word",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "text": "from",
+  "type": "word",
+  "start": 11.56,
+  "end": 11.68
+ },
+ {
+  "text": "March",
+  "type": "word",
+  "start": 11.88,
+  "end": 12.08
+ },
+ {
+  "text": "to",
+  "type": "word",
+  "start": 12.12,
+  "end": 12.16
+ },
+ {
+  "text": "December.",
+  "type": "word",
+  "start": 12.24,
+  "end": 12.88
+ },
+ {
+  "text": "[mischievously]",
+  "type": "word",
+  "start": 13.04,
+  "end": 13.16
+ },
+ {
+  "text": "And",
+  "type": "word",
+  "start": 13.18,
+  "end": 13.2
+ },
+ {
+  "text": "in",
+  "type": "word",
+  "start": 13.28,
+  "end": 13.36
+ },
+ {
+  "text": "seventeen",
+  "type": "word",
+  "start": 13.44,
+  "end": 13.76
+ },
+ {
+  "text": "fifty-two,",
+  "type": "word",
+  "start": 13.92,
+  "end": 14.88
+ },
+ {
+  "text": "Wednesday",
+  "type": "word",
+  "start": 14.96,
+  "end": 15.36
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "text": "second",
+  "type": "word",
+  "start": 15.72,
+  "end": 15.84
+ },
+ {
+  "text": "of",
+  "type": "word",
+  "start": 15.92,
+  "end": 16.0
+ },
+ {
+  "text": "September",
+  "type": "word",
+  "start": 16.08,
+  "end": 16.64
+ },
+ {
+  "text": "was",
+  "type": "word",
+  "start": 16.76,
+  "end": 16.88
+ },
+ {
+  "text": "followed",
+  "type": "word",
+  "start": 17.0,
+  "end": 17.2
+ },
+ {
+  "text": "by",
+  "type": "word",
+  "start": 17.32,
+  "end": 17.44
+ },
+ {
+  "text": "Thursday",
+  "type": "word",
+  "start": 17.52,
+  "end": 17.92
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 18.0,
+  "end": 18.08
+ },
+ {
+  "text": "fourteenth.",
+  "type": "word",
+  "start": 18.2,
+  "end": 19.12
+ },
+ {
+  "text": "Legend",
+  "type": "word",
+  "start": 19.28,
+  "end": 19.44
+ },
+ {
+  "text": "says",
+  "type": "word",
+  "start": 19.52,
+  "end": 19.76
+ },
+ {
+  "text": "crowds",
+  "type": "word",
+  "start": 19.84,
+  "end": 20.32
+ },
+ {
+  "text": "rioted",
+  "type": "word",
+  "start": 20.44,
+  "end": 20.88
+ },
+ {
+  "text": "for",
+  "type": "word",
+  "start": 20.92,
+  "end": 20.96
+ },
+ {
+  "text": "their",
+  "type": "word",
+  "start": 21.04,
+  "end": 21.12
+ },
+ {
+  "text": "eleven",
+  "type": "word",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "text": "days.",
+  "type": "word",
+  "start": 21.52,
+  "end": 22.24
+ },
+ {
+  "text": "They",
+  "type": "word",
+  "start": 22.36,
+  "end": 22.48
+ },
+ {
+  "text": "probably",
+  "type": "word",
+  "start": 22.68,
+  "end": 22.88
+ },
+ {
+  "text": "didn't.",
+  "type": "word",
+  "start": 22.96,
+  "end": 23.52
+ },
+ {
+  "text": "[warmly]",
+  "type": "word",
+  "start": 23.533,
+  "end": 23.587
+ },
+ {
+  "text": "But",
+  "type": "word",
+  "start": 23.6,
+  "end": 23.68
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 23.72,
+  "end": 23.76
+ },
+ {
+  "text": "old",
+  "type": "word",
+  "start": 23.84,
+  "end": 24.0
+ },
+ {
+  "text": "new",
+  "type": "word",
+  "start": 24.08,
+  "end": 24.16
+ },
+ {
+  "text": "year",
+  "type": "word",
+  "start": 24.24,
+  "end": 24.48
+ },
+ {
+  "text": "lives",
+  "type": "word",
+  "start": 24.56,
+  "end": 24.72
+ },
+ {
+  "text": "on:",
+  "type": "word",
+  "start": 24.8,
+  "end": 25.28
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 25.32,
+  "end": 25.36
+ },
+ {
+  "text": "UK",
+  "type": "word",
+  "start": 25.44,
+  "end": 25.76
+ },
+ {
+  "text": "tax",
+  "type": "word",
+  "start": 25.92,
+  "end": 26.08
+ },
+ {
+  "text": "year",
+  "type": "word",
+  "start": 26.16,
+  "end": 26.32
+ },
+ {
+  "text": "still",
+  "type": "word",
+  "start": 26.4,
+  "end": 26.64
+ },
+ {
+  "text": "starts",
+  "type": "word",
+  "start": 26.72,
+  "end": 27.04
+ },
+ {
+  "text": "on",
+  "type": "word",
+  "start": 27.08,
+  "end": 27.12
+ },
+ {
+  "text": "the",
+  "type": "word",
+  "start": 27.2,
+  "end": 27.28
+ },
+ {
+  "text": "sixth",
+  "type": "word",
+  "start": 27.36,
+  "end": 27.52
+ },
+ {
+  "text": "of",
+  "type": "word",
+  "start": 27.56,
+  "end": 27.6
+ },
+ {
+  "text": "April.",
+  "type": "word",
+  "start": 27.68,
+  "end": 28.24
+ }
+]

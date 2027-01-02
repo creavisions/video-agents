@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,040
+This year lasted 282 days.
+
+2
+00:00:03,280 --> 00:00:07,160
+England and Wales used to start the new year on the twenty-fifth of March.
+
+3
+00:00:07,360 --> 00:00:09,680
+Then Parliament moved it to the first of January,
+
+4
+00:00:09,760 --> 00:00:12,880
+so 1751 ran from March to December.
+
+5
+00:00:13,180 --> 00:00:16,640
+And in 1752, Wednesday the second of September
+
+6
+00:00:16,760 --> 00:00:19,120
+was followed by Thursday the fourteenth.
+
+7
+00:00:19,280 --> 00:00:22,240
+Legend says crowds rioted for their eleven days.
+
+8
+00:00:22,360 --> 00:00:23,520
+They probably didn't.
+
+9
+00:00:24,100 --> 00:00:25,780
+But the old new year lives on:
+
+10
+00:00:25,820 --> 00:00:28,740
+the UK tax year still starts on the sixth of April.
