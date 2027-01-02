@@ -20,6 +20,7 @@ Only when the latest Solaris proposal has an **APPROVE** reply from Abhinav (sin
 10. **Host**: copy the MP4 and cover to `creavisions/assets/video-agents/` as `vNN-<slug>.mp4` / `.jpg`, commit and push. Use the raw.githubusercontent URL.
 11. **Post** via Windsor.ai:
     - YouTube `upload_video` (account 185903): public, title = hook + ` #shorts`, description per brand guide, category 27, `made_for_kids` false.
+    - YouTube thumbnail (Abhinav, 2 Jan 2027: use the same brand cover as Instagram): after the upload has finished processing, call `youtube_update_video_thumbnail` with the hosted cover JPG (under 2 MB). If YouTube refuses because the channel isn't verified, note it in the report and carry on; don't email an alert for it.
     - Instagram `create_video_post` (account 17841452812302513): caption per brand guide, `share_to_feed` true, `thumb_offset` on the cover frame. Set `is_ai_generated` to true (Abhinav, 17 Dec 2026, from video #4). Instagram accepts the label only when the post is created, so check it before posting.
     - No AI label on YouTube. No voice credits, and no mention that the voice is AI, in any caption, description or comment.
 12. **First comment, in the same run, straight after posting** (never left for a later run): Instagram `create_comment` on the new Reel's media id with the closing question and the source link. YouTube's API can't post or pin a top-level comment, so the question and source sit at the top of the YouTube description. Put the comment id in your report.
